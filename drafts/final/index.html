@@ -238,6 +238,9 @@ svg.v{display:none;max-width:420px;margin-inline:auto}
 .contact .btn:hover{background:var(--nink);color:var(--night);border-color:var(--nink)}
 .contact .btn.go{background:var(--nroute);border-color:var(--nroute);color:var(--night)}
 .contact .btn.go:hover{background:var(--nink);border-color:var(--nink)}
+.contact .addr{gap:10px}
+.contact .addr span{font-size:var(--s1);color:var(--nsoft);border-left:1px solid var(--nline);padding-left:10px}
+.contact .addr:hover span{color:var(--night);border-color:var(--night)}
 footer{background:var(--night);color:var(--nsoft);padding:22px max(5vw,18px) calc(22px + env(safe-area-inset-bottom));font-size:var(--s1);border-top:1px solid var(--nline)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer button{background:none;border:0;padding:0;cursor:pointer;color:var(--nsoft);text-decoration:underline;text-underline-offset:4px}
@@ -456,7 +459,8 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
     <h2>Let’s talk<span class="dot">.</span></h2>
     <p>Hiring for a BA, product owner or service design role? Have an app idea? Write to me.</p>
     <div class="row">
-      <a class="btn go" href="mailto:samirabilhasanli@gmail.com">Send me an email</a>
+      <a class="btn go" href="mailto:samir@onecubestudio.com">Send me an email</a>
+      <button class="btn addr" type="button" data-copy aria-label="Copy samir@onecubestudio.com">samir@onecubestudio.com<span>Copy</span></button>
       <a class="btn" href="https://www.linkedin.com/in/samirabilhasanli">LinkedIn ↗</a>
       <a class="btn" href="cv.pdf">Download CV ↓</a>
     </div>
@@ -595,7 +599,8 @@ for(const b of $$('[data-zoom]'))b.addEventListener('click',()=>{$('#lbi').src=b
 for(const d of $$('dialog')){d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
 
 /* email */
-const copy=async()=>{try{await navigator.clipboard.writeText('samirabilhasanli@gmail.com');toast('Email copied')}catch(e){toast('samirabilhasanli@gmail.com')}};
+const copy=async()=>{try{await navigator.clipboard.writeText('samir@onecubestudio.com');toast('Email copied')}catch(e){toast('samir@onecubestudio.com')}};
+$('[data-copy]').addEventListener('click',copy);
 
 /* shortcuts */
 const kd=$('#keys');
