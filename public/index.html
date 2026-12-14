@@ -340,13 +340,17 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:15px;transition:opacity .25s,transform .35s var(--out)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.kd[open],.gm[open],.gc.no{animation:none}}
+.studio-hd{max-width:60ch;margin-bottom:8px}.vein .studio-hd h2{font-size:clamp(52px,9.5vw,156px);letter-spacing:-.05em;line-height:.85;margin:.15em 0 .3em}.studio-hd+.eco{margin-top:clamp(40px,5vw,64px)}.studio-hd .btn{margin-top:18px}
+.spot{margin-top:clamp(56px,8vw,104px);padding-top:clamp(40px,6vw,72px);border-top:1px solid var(--line,rgba(127,127,127,.25))}
+.app-t{font:900 clamp(72px,11vw,176px)/.82 var(--fd);letter-spacing:-.06em;margin:.1em 0 .2em}
+.eco-tail{margin-top:40px}
 </style>
 </head>
 <body>
 <div class="prog" aria-hidden="true"></div>
 <header class="bar">
   <a class="name" href="#top">Samir Abilhasanli</a>
-  <a class="l" href="#work">Work</a><a class="l" href="#vein">Vein</a><a class="l" href="#route">Route</a><a class="l" href="#contact">Contact</a>
+  <a class="l" href="#work">Work</a><a class="l" href="#studio">Studio</a><a class="l" href="#route">Route</a><a class="l" href="#contact">Contact</a>
   <button class="ico" id="theme" type="button" aria-label="Switch light or dark"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
 </header>
 
@@ -387,38 +391,48 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
   <a class="btn g rv" href="#contact">Tell me about your idea</a>
 </div></section>
 
-<section class="sec pad vein" id="vein"><div class="wrap">
-  <div class="grid">
-    <div class="rv">
-      <p class="mono">OneCubeStudio · founder</p>
-      <h2>Vein</h2>
-      <p class="lede">A music player for the songs you already own. I founded it and run it, from roadmap to release.</p>
-      <p class="soft" style="color:var(--soft)">Radio, podcasts, synced lyrics, and rooms to listen together with friends. No account needed for the library. AI writes the Flutter and Firebase code. I write the specs, review the design, test every change and ship it.</p>
-      <ul class="plat">
-        <li><a href="https://play.google.com/store/apps/details?id=abyssal.works.vein"><b>Android</b><small>Google Play</small></a></li>
-        <li><a href="https://apps.apple.com/app/id6828825988"><b>iPhone and iPad</b><small>App Store</small></a></li>
-        <li><a href="https://veinmusic.app"><b>Windows</b><small>veinmusic.app</small></a></li>
-        <li><a href="https://veinmusic.app"><b>Linux</b><small>veinmusic.app</small></a></li>
-        <li><a href="https://web.veinmusic.app"><b>Web</b><small>web.veinmusic.app</small></a></li>
-        <li><span><b>Mac</b><small>Coming next</small></span></li>
-      </ul>
-    </div>
-    <div class="stage" id="stage">
-      <button class="d" type="button" data-zoom="vein.jpg" data-cap="Vein on a computer: the now playing screen"><img src="vein.jpg" alt="Vein on a computer, the now playing screen" width="1469" height="828"></button>
-      <button class="p1" type="button" data-zoom="phone-now.jpg" data-cap="Vein on a phone: now playing"><img src="phone-now.jpg" alt="Vein on a phone, now playing" width="418" height="738" loading="lazy"></button>
-      <button class="p2" type="button" data-zoom="phone-lyrics.jpg" data-cap="Vein on a phone: synced lyrics"><img src="phone-lyrics.jpg" alt="Vein on a phone, synced lyrics" width="418" height="738" loading="lazy"></button>
-    </div>
+<section class="sec pad vein" id="studio"><div class="wrap">
+  <div class="studio-hd rv">
+    <p class="mono">Founder · OneCubeStudio</p>
+    <h2>OneCube<wbr>Studio</h2>
+    <p class="lede">A one-person studio in Baku building OneCube: small apps for music, chat, notes and play that share one account. I run the product, from roadmap to release. AI writes the code.</p>
+    <a class="btn g" href="https://onecubestudio.com">Visit onecubestudio.com</a>
   </div>
   <div class="eco">
-    <div class="eco-hd rv"><p class="mono">OneCubeStudio · the ecosystem</p><h3>One account across every app</h3><p>One login, one friends list and one encrypted inbox, shared by every OneCubeStudio app. Open someone’s profile in Vein and see they are in a Heyo voice room.</p></div>
+    <div class="eco-hd rv"><h3>One account across every app</h3><p>One login, one friends list and one encrypted inbox, shared by every OneCubeStudio app. Open someone’s profile in Vein and see they are in a Heyo voice room.</p></div>
     <div class="eco-rail" aria-hidden="true"><span class="hub">One account</span></div>
     <ul class="eco-apps">
       <li class="rv"><span class="tag work">In the works</span><h4>OneCube login</h4><p>One sign-in for every app, carrying your profile, friends and inbox. Vein moves onto it first.</p></li>
-      <li class="rv"><span class="tag live">Live</span><h4>Vein</h4><p>The music player above, on five platforms. Friends see what you are listening to.</p></li>
+      <li class="rv"><span class="tag live">Live</span><h4>Vein</h4><p>The music player below, on five platforms. Friends see what you are listening to.</p></li>
       <li class="rv"><span class="tag work">In the works</span><h4>Heyo</h4><p>Encrypted chat with private rooms, voice rooms and presence. The home for every conversation across the apps.</p></li>
       <li class="rv"><span class="tag">Idea</span><h4>OneCube Notes</h4><p>Private, encrypted notes on anything in the apps, like a song in Vein or a friend in Heyo, gathered in one place.</p></li>
       <li class="rv"><span class="tag">Later</span><h4>Games</h4><p>Small offline games. Sign in with OneCube and friends see what you are playing.</p></li>
     </ul>
+  </div>
+  <div class="spot" id="vein">
+  <div class="grid">
+      <div class="rv">
+        <p class="mono">The first app · live</p>
+        <h3 class="app-t">Vein</h3>
+        <p class="lede">A music player for the songs you already own. The first OneCube app, on five platforms today.</p>
+        <p class="soft" style="color:var(--soft)">Radio, podcasts, synced lyrics, and rooms to listen together with friends. No account needed for the library. AI writes the Flutter and Firebase code. I write the specs, review the design, test every change and ship it.</p>
+        <ul class="plat">
+          <li><a href="https://play.google.com/store/apps/details?id=abyssal.works.vein"><b>Android</b><small>Google Play</small></a></li>
+          <li><a href="https://apps.apple.com/app/id6828825988"><b>iPhone and iPad</b><small>App Store</small></a></li>
+          <li><a href="https://veinmusic.app"><b>Windows</b><small>veinmusic.app</small></a></li>
+          <li><a href="https://veinmusic.app"><b>Linux</b><small>veinmusic.app</small></a></li>
+          <li><a href="https://web.veinmusic.app"><b>Web</b><small>web.veinmusic.app</small></a></li>
+          <li><span><b>Mac</b><small>Coming next</small></span></li>
+        </ul>
+      </div>
+      <div class="stage" id="stage">
+        <button class="d" type="button" data-zoom="vein.jpg" data-cap="Vein on a computer: the now playing screen"><img src="vein.jpg" alt="Vein on a computer, the now playing screen" width="1469" height="828"></button>
+        <button class="p1" type="button" data-zoom="phone-now.jpg" data-cap="Vein on a phone: now playing"><img src="phone-now.jpg" alt="Vein on a phone, now playing" width="418" height="738" loading="lazy"></button>
+        <button class="p2" type="button" data-zoom="phone-lyrics.jpg" data-cap="Vein on a phone: synced lyrics"><img src="phone-lyrics.jpg" alt="Vein on a phone, synced lyrics" width="418" height="738" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+  <div class="eco eco-tail">
     <p class="eco-also rv"><span class="mono">Separate from OneCubeStudio</span> <b>Mochi AI</b>, co-founder since Sep 2026. An AI app for iOS and the web. I handled the technical side.</p>
   </div>
 </div></section>
@@ -662,7 +676,7 @@ $$('.rv').forEach(el=>io.observe(el));
 for(const n of $$('[data-n]'))if(RM)n.textContent=n.dataset.n+(n.dataset.s||'');
 
 /* scroll effects */
-const prog=$('.prog'),rt=$('#rt'),stage=$('#stage'),secs=['work','vein','route','contact'].map(id=>document.getElementById(id)),links=$$('.bar a.l');
+const prog=$('.prog'),rt=$('#rt'),stage=$('#stage'),secs=['work','studio','route','contact'].map(id=>document.getElementById(id)),links=$$('.bar a.l');
 function onScroll(){const h=document.documentElement,max=h.scrollHeight-innerHeight;prog.style.setProperty('--p',max>0?scrollY/max:0);
  const r=rt.getBoundingClientRect(),f=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));rt.style.setProperty('--rp',f);
  for(const li of rt.children){li.classList.toggle('lit',li.getBoundingClientRect().top<innerHeight*.6)}
