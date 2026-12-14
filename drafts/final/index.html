@@ -239,8 +239,9 @@ svg.v{display:none;max-width:420px;margin-inline:auto}
 .mail{position:relative}
 .mail summary{list-style:none;cursor:pointer;background:var(--nroute);border-color:var(--nroute);color:var(--night)}
 .mail summary::-webkit-details-marker{display:none}
-.mail summary::after{content:"▾";font-size:12px;transition:transform .2s var(--ease)}
-.mail summary::after{content:"▴"}.mail[open] summary::after{transform:rotate(180deg)}
+.mail summary{display:inline-flex;align-items:center;gap:10px}
+.mail .chev{width:14px;height:14px;flex:none;transition:transform .2s var(--ease)}
+.mail[open] .chev{transform:rotate(180deg)}
 .mail .menu{position:absolute;left:0;bottom:calc(100% + 8px);z-index:4;min-width:100%;background:var(--npanel);border:1px solid var(--nline);border-radius:14px;padding:6px;display:grid}
 .mail .menu a,.mail .menu button{display:block;text-align:left;padding:10px 14px;border-radius:9px;text-decoration:none;background:none;border:0;cursor:pointer;color:var(--nink)}
 .mail .menu a:hover,.mail .menu button:hover{background:var(--nline)}
@@ -463,7 +464,7 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
     <p>Hiring for a BA, product owner or service design role? Have an app idea? Write to me.</p>
     <div class="row">
       <details class="mail">
-        <summary class="btn">samirabilhasanli@gmail.com</summary>
+        <summary class="btn" aria-label="Email options for samirabilhasanli@gmail.com">samirabilhasanli@gmail.com<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 9l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
         <div class="menu">
           <a href="https://mail.google.com/mail/?view=cm&amp;to=samirabilhasanli@gmail.com" target="_blank" rel="noopener">Open in Gmail ↗</a>
           <button type="button" data-copy>Copy address</button>
