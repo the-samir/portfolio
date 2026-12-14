@@ -6,7 +6,7 @@
 <title>Samir Abilhasanli</title>
 <meta name="claude:search" content="A one-page personal portfolio that runs like a BPMN process. The first screen is a swimlane diagram where a token travels from a client's idea to an app in the store, pausing at each step. Projects sit beside a sticky index, each with its own small drawn process. Vein, the owner's music app, has clickable platforms and screenshots that open full size. Porcelain and ink with a deep wine route, and a navy night mode.">
 <meta name="description" content="Samir Abilhasanli, service designer and product owner in Baku. Government digital services, product work at Azsoftware, and founder of OneCubeStudio, maker of the Vein music player.">
-<meta name="theme-color" content="#f4f3f0">
+<meta name="theme-color" content="#f4f3f0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Samir Abilhasanli, service designer and product owner">
 <meta property="og:description" content="I turn messy processes into clear specs, and ideas into shipped apps.">
 <meta property="og:image" content="https://samirabilhasanli.cv/photo.jpg">
@@ -16,9 +16,9 @@
 <script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#f4f3f0,#0c1420);--panel:light-dark(#fbfaf8,#111b2a);--tint:light-dark(#ebe8e1,#16233a);--ink:light-dark(#141518,#e9edf2);--soft:light-dark(#5b5a56,#9eaabb);--line:light-dark(#d6d2ca,#26344a);
---route:light-dark(#7a1f2e,#ec97a5);--on:light-dark(#fff,#0c1420);
---night:#0c1420;--nink:#e9edf2;--nsoft:#9eaabb;--nline:#26344a;--npanel:#131f31;--nroute:#ec97a5;
+--bg:light-dark(#f4f3f0,#000);--panel:light-dark(#fbfaf8,#0e0e0e);--tint:light-dark(#ebe8e1,#161616);--ink:light-dark(#141518,#ededed);--soft:light-dark(#5b5a56,#a3a3a3);--line:light-dark(#d6d2ca,#2a2a2a);
+--route:light-dark(#7a1f2e,#ec97a5);--on:light-dark(#fff,#000);
+--night:light-dark(#0c1420,#000);--nink:light-dark(#e9edf2,#ededed);--nsoft:light-dark(#9eaabb,#a3a3a3);--nline:light-dark(#26344a,#2a2a2a);--npanel:light-dark(#131f31,#0e0e0e);--nroute:#ec97a5;
 --fd:Overpass,system-ui,sans-serif;--fb:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --s1:14px;--s2:17px;--s3:21px;--s4:clamp(32px,4.2vw,50px);--s5:clamp(52px,9vw,128px);
 --ease:cubic-bezier(.2,.7,.2,1)}
@@ -122,7 +122,7 @@ svg.v{display:none;max-width:420px;margin-inline:auto}
 }
 
 /* Vein */
-.vein{background:var(--night);color:var(--nink)}
+.vein{background:var(--night);color:var(--nink);border-block:1px solid var(--nline)}
 .vein .soft{color:var(--nsoft)}
 .vein .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(28px,4vw,64px);align-items:center}
 @media(max-width:900px){.vein .grid{grid-template-columns:minmax(0,1fr)}}
@@ -227,7 +227,7 @@ svg.v{display:none;max-width:420px;margin-inline:auto}
 .cols small{display:block;color:var(--soft);font-size:var(--s1)}
 
 /* contact */
-.contact{background:var(--night);color:var(--nink)}
+.contact{background:var(--night);color:var(--nink);border-top:1px solid var(--nline)}
 .contact .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
 @media(max-width:720px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 .ring{width:clamp(130px,18vw,220px);aspect-ratio:1;border-radius:50%;border:2px solid var(--nink);display:grid;place-items:center;text-align:center;font:800 var(--s2)/1.2 var(--fd)}
