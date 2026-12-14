@@ -250,6 +250,35 @@ footer{background:var(--night);color:var(--nsoft);padding:22px max(5vw,18px) cal
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer button{background:none;border:0;padding:0;cursor:pointer;color:var(--nsoft);text-decoration:underline;text-underline-offset:4px}
 
+/* project cards open a case sheet */
+.proj{position:relative}
+.proj .open{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:0;border:0;background:none;color:var(--route);font:600 var(--s1)/1 var(--fb);cursor:pointer}
+.proj .open::after{content:"";position:absolute;inset:0}
+.proj .open svg{transition:transform .2s var(--ease)}
+.proj:hover .open svg,.proj .open:focus-visible svg{transform:translateX(4px)}
+.proj:hover h3{text-decoration:underline;text-decoration-color:var(--route);text-decoration-thickness:2px;text-underline-offset:6px}
+.proj:hover .mini{border-color:var(--ink)}
+.proj .open:focus-visible{outline:0}.proj:has(.open:focus-visible){outline:3px solid var(--route);outline-offset:6px;border-radius:12px}
+.case{margin:0 0 0 auto;width:min(720px,100vw);max-width:none;height:100dvh;max-height:none}
+.case .sheet{background:var(--panel);border-left:1px solid var(--line);height:100%;display:flex;flex-direction:column}
+.case .ch{display:flex;align-items:center;gap:10px;padding:14px clamp(18px,3vw,32px);border-bottom:1px solid var(--line);font-size:var(--s1);color:var(--soft)}
+.case .ch span{margin-right:auto;font-variant-numeric:tabular-nums}
+.case .cb{overflow-y:auto;padding:clamp(22px,4vw,40px) clamp(18px,3vw,32px) 48px;overscroll-behavior:contain}
+.case .cb > small{display:block;color:var(--soft);font-size:var(--s1);font-weight:600;margin-bottom:8px}
+.case .cb h2{font-size:clamp(30px,4vw,46px);margin-bottom:14px}
+.case .cb > p{color:var(--soft);margin:0 0 8px}
+.case .cb > p strong{color:var(--ink);font-weight:600}
+.case h3{font-size:var(--s1);text-transform:uppercase;letter-spacing:.08em;color:var(--route);margin:34px 0 12px}
+.case .did{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:d}
+.case .did li{counter-increment:d;display:grid;grid-template-columns:34px 1fr;align-items:start;gap:10px}
+.case .did li::before{content:counter(d,decimal-leading-zero);font:800 var(--s1)/1.9 var(--fd);color:var(--soft)}
+.case .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;align-items:start}.case .shots button:only-child{grid-column:1/-1}
+.case .shots button{display:block;aspect-ratio:1504/960;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);cursor:zoom-in}
+.case .shots img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s var(--ease)}.case .shots button:hover img{transform:scale(1.03)}
+.case .links{display:flex;flex-wrap:wrap;gap:10px}
+.case .mini{margin-top:0}
+.case .flow2{margin-top:0}
+@media (prefers-reduced-motion:no-preference){.case[open] .sheet{animation:slide .38s var(--ease)}@keyframes slide{from{transform:translateX(40px);opacity:0}}}
 /* dialogs */
 dialog{border:0;padding:0;background:none;color:var(--ink);max-width:min(94vw,1200px)}
 dialog::backdrop{background:var(--night);opacity:.86}
@@ -380,13 +409,13 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
     <ol><li><a href="#p-eanq">e-ƏNQ</a></li><li><a href="#p-formulyar">E-Formulyar</a></li><li><a href="#p-safeiz">SafeIz</a></li><li><a href="#p-ideabank">IdeaBank</a></li><li><a href="#p-canscreen">Canscreen</a></li><li><a href="#p-workspace">AI workspace for analysts</a></li></ol>
   </aside>
   <div>
-    <article class="proj" id="p-mygov"><small>Service designer&ensp;·&ensp;Innovation and Digital Development Agency</small><h3>myGov services</h3><p><strong>19 services</strong> on Azerbaijan’s government portal, from AS-IS analysis to BRD. I map how each service works today, find the steps that can go, and write the requirements developers build from.</p><div class="mini" data-flow="AS-IS|TO-BE|?Agreed?|BRD"></div></article>
-    <article class="proj" id="p-ayna"><small>Product owner, BA&ensp;·&ensp;Azsoftware</small><h3>AYNA e-services portal</h3><p>The single e-services portal of the Land Transport Agency.</p><div class="mini" data-flow="Carrier|AYNA portal|Agency"></div></article>
-    <article class="proj" id="p-eanq"><small>Product owner, BA&ensp;·&ensp;Azsoftware</small><h3>e-ƏNQ</h3><p><strong>Elektron əmtəə nəqliyyat qaiməsi</strong>, the electronic waybill for goods transport. A subsystem of AYNA, used to monitor domestic freight.</p><div class="mini" data-flow="Waybill issued|Freight moves|Agency monitors"></div></article>
-    <article class="proj" id="p-formulyar"><small>Product owner, BA&ensp;·&ensp;Azsoftware</small><h3>E-Formulyar</h3><p>A mobile app for carriers to fill in trip forms electronically, as the law requires.</p><div class="mini" data-flow="Carrier|Trip form|Submitted"></div></article>
-    <article class="proj" id="p-safeiz"><small>BA, project manager&ensp;·&ensp;Azsoftware</small><h3>SafeIz</h3><p>A system for reporting security incidents.</p><div class="mini" data-flow="Incident|Report|?Complete?|Review"></div></article>
-    <article class="proj" id="p-ideabank"><small>BA, project manager&ensp;·&ensp;Azsoftware</small><h3>IdeaBank</h3><p>AzCon Holding’s system for collecting and rating ideas.</p><div class="mini" data-flow="Idea|Collected|Rated|Picked"></div></article>
-    <article class="proj" id="p-canscreen"><small>BA&ensp;·&ensp;Azsoftware</small><h3>Canscreen</h3><p>A web platform that digitises hiring and automates first screening.</p><div class="mini" data-flow="Applicant|Auto screening|Shortlist|Recruiter"></div></article>
+    <article class="proj" id="p-mygov"><small>Service designer&ensp;·&ensp;Innovation and Digital Development Agency</small><h3>myGov services</h3><p><strong>19 services</strong> on Azerbaijan’s government portal, from AS-IS analysis to BRD. I map how each service works today, find the steps that can go, and write the requirements developers build from.</p><div class="mini" data-flow="AS-IS|TO-BE|?Agreed?|BRD"></div><button class="open" type="button" data-case="mygov" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
+    <article class="proj" id="p-ayna"><small>Product owner, BA&ensp;·&ensp;Azsoftware</small><h3>AYNA e-services portal</h3><p>The single e-services portal of the Land Transport Agency.</p><div class="mini" data-flow="Carrier|AYNA portal|Agency"></div><button class="open" type="button" data-case="ayna" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
+    <article class="proj" id="p-eanq"><small>Product owner, BA&ensp;·&ensp;Azsoftware</small><h3>e-ƏNQ</h3><p><strong>Elektron əmtəə nəqliyyat qaiməsi</strong>, the electronic waybill for goods transport. A subsystem of AYNA, used to monitor domestic freight.</p><div class="mini" data-flow="Waybill issued|Freight moves|Agency monitors"></div><button class="open" type="button" data-case="eanq" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
+    <article class="proj" id="p-formulyar"><small>Product owner, BA&ensp;·&ensp;Azsoftware</small><h3>E-Formulyar</h3><p>A mobile app for carriers to fill in trip forms electronically, as the law requires.</p><div class="mini" data-flow="Carrier|Trip form|Submitted"></div><button class="open" type="button" data-case="formulyar" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
+    <article class="proj" id="p-safeiz"><small>BA, project manager&ensp;·&ensp;Azsoftware</small><h3>SafeIz</h3><p>A mobile app for reporting and managing security incidents, so management hears about them in real time.</p><div class="mini" data-flow="Incident|Report|?Complete?|Review"></div><button class="open" type="button" data-case="safeiz" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
+    <article class="proj" id="p-ideabank"><small>BA, project manager&ensp;·&ensp;Azsoftware</small><h3>IdeaBank</h3><p>AzCon Holding’s system for collecting and rating ideas.</p><div class="mini" data-flow="Idea|Collected|Rated|Picked"></div><button class="open" type="button" data-case="ideabank" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
+    <article class="proj" id="p-canscreen"><small>BA&ensp;·&ensp;Azsoftware</small><h3>Canscreen</h3><p>A web platform that digitises hiring and automates first screening.</p><div class="mini" data-flow="Applicant|Auto screening|Shortlist|Recruiter"></div><button class="open" type="button" data-case="canscreen" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
     <article class="proj" id="p-workspace"><small>Case study&ensp;·&ensp;Innovation and Digital Development Agency</small><h3>An AI workspace for analysts</h3><p>I built a shared Claude Code workspace so analysts stop writing the same documents from scratch.</p>
       <div class="flow2" style="margin-top:18px">
         <div class="step"><small>Before</small><p>Every service started from zero: AS-IS notes, BRDs, BPMN models and API test notes, each written by hand.</p></div>
@@ -395,7 +424,7 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
         <div class="arrow" aria-hidden="true"></div>
         <div class="step"><small>Result</small><p class="nums"><span><b class="big">12+</b>analysts</span></p><p>work with it.</p></div>
       </div>
-    </article>
+    <button class="open" type="button" data-case="workspace" aria-haspopup="dialog">Open project<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></article>
   </div>
 </div></section>
 
@@ -479,6 +508,14 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
 
 <footer><div class="wrap"><span>© 2026 Samir Abilhasanli&ensp;·&ensp;OneCubeStudio</span><button type="button" id="keysFoot">Press K for shortcuts</button></div></footer>
 
+<dialog class="case" id="case" aria-labelledby="ct"><div class="sheet">
+  <div class="ch"><span id="cn"></span>
+    <button class="ico" type="button" id="cprev" aria-label="Previous project"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4l-4 4 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="ico" type="button" id="cnext" aria-label="Next project"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="ico" type="button" data-close aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="cb" id="cb"></div>
+</div></dialog>
 <dialog class="lb" id="lb" aria-label="Screenshot"><button class="x" type="button" data-close aria-label="Close">×</button><img id="lbi" alt="" src="vein.jpg"><p id="lbc"></p></dialog>
 <dialog id="keys" aria-labelledby="kh"><div class="keys">
   <h2 id="kh">Shortcuts and extras</h2>
@@ -607,6 +644,44 @@ const lb=$('#lb');
 for(const b of $$('[data-zoom]'))b.addEventListener('click',()=>{$('#lbi').src=b.dataset.zoom;$('#lbi').alt=b.querySelector('img').alt;$('#lbc').textContent=b.dataset.cap;lb.showModal()});
 for(const d of $$('dialog')){d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
 
+/* project sheets */
+const AZ='https://azsoftware.az/projects/';
+const BA=['Wrote the BRD, specs and test scenarios','Supported UAT and triaged defects and change requests'];
+const CASES={
+ mygov:{did:['Map how each service works today (AS-IS) and how it should work (TO-BE) in BPMN','Run workshops with the agencies that own the services','Test the APIs in Postman and review the Figma mockups','Write the BRD the developers build from']},
+ ayna:{did:['Ran the backlog with user stories and acceptance criteria',...BA,'Led the work to launch'],shots:[['work/ayna-1.jpg','AYNA, the list of applications'],['work/ayna-2.jpg','AYNA, a new application step by step']],links:[['Project page at Azsoftware',AZ+2]]},
+ eanq:{did:['Ran the backlog with user stories and acceptance criteria',...BA,'Led the work to launch'],shots:[['work/eanq-1.jpg','e-ƏNQ, a waybill with its parties, addresses and cargo']],links:[['Project page at Azsoftware',AZ+12]]},
+ formulyar:{did:['Ran the backlog with user stories and acceptance criteria',...BA,'Led the work to launch'],shots:[['work/formulyar-1.jpg','E-Formulyar on a phone']],links:[['Project page at Azsoftware',AZ+4]]},
+ safeiz:{did:[...BA,'Managed the project with the client and the team'],links:[['Project page at Azsoftware',AZ+11]]},
+ ideabank:{did:[...BA,'Managed the project with the client and the team'],shots:[['work/ideabank-1.jpg','IdeaBank, sending an idea']],links:[['Project page at Azsoftware',AZ+17]]},
+ canscreen:{did:BA,shots:[['work/canscreen-1.jpg','Canscreen, a candidate with a resume score']],links:[['Project page at Azsoftware',AZ+7]]},
+ workspace:{did:['Wrote 22 skills that produce each document in the agency’s format','Set up 17 agents that check the work against the rules','Keep it all in one place with GitHub Actions']}
+};
+const order=$$('.proj').map(a=>a.id.slice(2)),cs=$('#case'),cb=$('#cb');let ci=0;
+const arrow=`<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+for(const b of $$('.proj .open')){const n=(CASES[b.dataset.case].shots||[]).length;if(n)b.firstChild.textContent=`Open project, ${n} screen${n>1?'s':''}`}
+function showCase(i){
+ ci=(i+order.length)%order.length;const k=order[ci],a=$('#p-'+k),d=CASES[k];
+ const f=a.querySelector('.mini'),f2=a.querySelector('.flow2');
+ let h=`<small>${a.querySelector('small').innerHTML}</small><h2 id="ct">${a.querySelector('h3').innerHTML}</h2><p>${a.querySelector('p').innerHTML}</p>`;
+ if(d.shots)h+=`<h3>Screens</h3><div class="shots">${d.shots.map(([u,c])=>`<button type="button" data-z="${u}" data-c="${esc(c)}"><img src="${u}" alt="${esc(c)}" loading="lazy" width="1504" height="960"></button>`).join('')}</div>`;
+ h+=`<h3>What I did</h3><ol class="did">${d.did.map(t=>`<li><span>${t}</span></li>`).join('')}</ol>`;
+ if(f)h+=`<h3>How it flows</h3><div class="mini on" data-flow="${f.dataset.flow}"></div>`;
+ if(f2)h+=`<h3>How it works</h3>${f2.outerHTML.replace(' style="margin-top:18px"','')}`;
+ if(d.links)h+=`<h3>Links</h3><div class="links">${d.links.map(([t,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${t}${arrow}</a>`).join('')}</div>`;
+ cb.innerHTML=h;cb.scrollTop=0;
+ const m=cb.querySelector('.mini');if(m)drawMini(m,'c'+ci);
+ for(const z of cb.querySelectorAll('[data-z]'))z.addEventListener('click',()=>{$('#lbi').src=z.dataset.z;$('#lbi').alt=z.dataset.c;$('#lbc').textContent=z.dataset.c;lb.showModal()});
+ $('#cn').textContent=`Project ${ci+1} of ${order.length}`;
+ try{history.replaceState(null,'','#case-'+k)}catch(e){}
+}
+for(const b of $$('.proj .open'))b.addEventListener('click',()=>{showCase(order.indexOf(b.dataset.case));cs.showModal()});
+$('#cprev').addEventListener('click',()=>showCase(ci-1));
+$('#cnext').addEventListener('click',()=>showCase(ci+1));
+document.addEventListener('keydown',e=>{if(!cs.open||lb.open)return;if(e.key==='ArrowRight'){e.preventDefault();showCase(ci+1)}if(e.key==='ArrowLeft'){e.preventDefault();showCase(ci-1)}});
+cs.addEventListener('close',()=>{try{history.replaceState(null,'','#work')}catch(e){}const b=$(`.proj .open[data-case="${order[ci]}"]`);b&&b.focus({preventScroll:true})});
+{const m=location.hash.match(/^#case-(\w+)/);if(m&&order.includes(m[1])){showCase(order.indexOf(m[1]));cs.showModal()}}
+
 /* email */
 const EMAIL='samirabilhasanli@gmail.com';
 const copy=async()=>{let ok=false;try{await navigator.clipboard.writeText(EMAIL);ok=true}catch(e){const t=document.createElement('textarea');t.value=EMAIL;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{ok=document.execCommand('copy')}catch(_){}t.remove()}
@@ -632,8 +707,8 @@ const map={r:'run',n:'theme',c:'copy',l:'loop',v:'cv'};
 document.addEventListener('keydown',e=>{
  if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea/i.test(e.target.tagName))return;
  const k=e.key.toLowerCase();
- if(k==='k'||k==='?'){e.preventDefault();kd.open?kd.close():kd.showModal();return}
- if(map[k]&&!lb.open){kd.open&&kd.close();acts[map[k]]()}
+ if((k==='k'||k==='?')&&!cs.open){e.preventDefault();kd.open?kd.close():kd.showModal();return}
+ if(map[k]&&!lb.open&&!cs.open){kd.open&&kd.close();acts[map[k]]()}
 });
 }
 </script>
