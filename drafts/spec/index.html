@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samir Abilhasanli, spec look</title>
+<meta name="claude:search" content="A one-page personal portfolio set like a sharp product specification. A cover table with role and status, shipped apps with a platform status table, a project register, an app-building offer written as acceptance criteria, and a change log of jobs. White paper, black type, one cobalt accent, IBM Plex type.">
+<meta name="description" content="Samir Abilhasanli, service designer and product owner in Baku. Government digital services, product work at Azsoftware, and founder of OneCubeStudio, maker of the Vein music player.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1115);--ink:light-dark(#111,#eceef3);--soft:light-dark(#575c66,#a3a9b5);--line:light-dark(#111,#eceef3);--hair:light-dark(#dcdfe5,#2a2e37);--acc:light-dark(#1d3bff,#8c9dff);--tint:light-dark(#eef1ff,#191d2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 12px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:58px}
+nav b{margin-right:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;white-space:nowrap;font-size:15px}
+nav a:hover{color:var(--acc)}
+@media(max-width:720px){nav .opt{display:none}}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700}
+.btn.go{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0f1115)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+/* section head: title left, one-line point right, rule above */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px 40px;border-top:2px solid var(--line);padding-top:18px;margin-bottom:30px}
+.head p{color:var(--soft);font-size:18px;margin:0;align-self:end}
+@media(max-width:760px){.head{grid-template-columns:1fr}}
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.lead{font-size:clamp(19px,2.1vw,23px);margin:20px 0 26px;max-width:30em}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--hair)}
+th{font-weight:700}
+thead th{border-bottom:2px solid var(--line);font-size:14px;color:var(--soft);font-weight:500}
+.meta{margin-bottom:28px}
+.meta th{width:9.5em;color:var(--soft);font-weight:500}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--soft);padding-top:10px;border-top:1px solid var(--hair);margin-top:12px}
+.hero figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+/* status pills */
+.ok{display:inline-block;font-size:14px;font-weight:700;padding:1px 10px;background:var(--tint);color:var(--acc)}
+.wait{display:inline-block;font-size:14px;font-weight:500;padding:0 9px;border:1px solid var(--hair);color:var(--soft)}
+/* vein */
+.vein{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.vein{grid-template-columns:1fr}}
+.vein figure img{border:2px solid var(--line)}
+.vein .row{margin-top:20px}
+/* case study */
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.figs div{padding:18px 16px 16px 0;color:var(--soft);font-size:15px}
+.figs div+div{border-left:1px solid var(--hair);padding-left:16px}
+.figs strong{display:block;font-family:"IBM Plex Serif",Georgia,serif;font-size:clamp(40px,6vw,72px);line-height:1;color:var(--acc);font-weight:600}
+.psr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+@media(max-width:760px){.psr{grid-template-columns:1fr}}
+.psr b{display:block;margin-bottom:6px}
+.psr p{color:var(--soft)}
+/* acceptance criteria offer */
+.offer{background:var(--tint)}
+.ac{list-style:none;margin:0;padding:0;border-top:2px solid var(--line)}
+.ac li{display:grid;grid-template-columns:44px minmax(0,9em) minmax(0,1fr);gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--hair);align-items:start}
+@media(max-width:640px){.ac li{grid-template-columns:44px minmax(0,1fr)}.ac li span:last-child{grid-column:2}}
+.box{width:26px;height:26px;border:2px solid var(--line);display:grid;place-items:center;margin-top:2px}
+.box::after{content:"";width:12px;height:7px;border:solid var(--acc);border-width:0 0 3px 3px;transform:rotate(-45deg) translate(1px,-1px)}
+.ac b{font-size:18px}
+.ac span:last-child{color:var(--soft)}
+.note{margin-top:26px;font-size:18px;max-width:46em;border-left:4px solid var(--acc);padding-left:18px}
+/* change log */
+.log td:first-child{white-space:nowrap;color:var(--soft);width:12em}
+.log ul{margin:6px 0 0;padding-left:18px;color:var(--soft)}
+.log h3{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:18px;font-weight:700}
+.log h3 span{font-weight:400;color:var(--soft)}
+.free{font-size:13px;font-weight:700;color:var(--acc);margin-left:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:30px}
+.cols h3{border-top:2px solid var(--line);padding-top:12px;margin-bottom:6px}
+.cols ul{list-style:none;padding:0;margin:0}
+.cols li{padding:9px 0;border-bottom:1px solid var(--hair)}
+.cols small{display:block;color:var(--soft);font-size:14px}
+.contact{background:var(--acc);color:light-dark(#fff,#0f1115)}
+.contact h2{font-size:clamp(36px,5vw,60px)}
+.contact p{font-size:19px;max-width:36em;margin:16px 0 24px}
+.contact .btn{border-color:currentColor;color:inherit}
+.contact .btn.go{background:light-dark(#fff,#0f1115);color:var(--acc);border-color:light-dark(#fff,#0f1115)}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--hair)}.stack td,.stack th{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before,.stack th::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft);font-weight:400;font-size:13px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack tbody>tr>*:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Samir Abilhasanli</b>
+  <a class="opt" href="#work">Work</a>
+  <a class="opt" href="#build">Build your app</a>
+  <a class="opt" href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Samir Abilhasanli</h1>
+    <p class="lead">I turn messy processes into clear specs, and ideas into shipped apps.</p>
+    <table class="meta">
+      <tr><th>Role</th><td>Service designer and product owner</td></tr>
+      <tr><th>Now</th><td>Designing myGov services at the Innovation and Digital Development Agency. Running Vein at OneCubeStudio.</td></tr>
+      <tr><th>Experience</th><td>5 years in IT, 2 of them as a BA and product owner</td></tr>
+      <tr><th>Open to</th><td>BA, product owner and service design roles. App projects from idea to store.</td></tr>
+    </table>
+    <div class="row">
+      <a class="btn go" href="#contact">Hire me</a>
+      <a class="btn" href="#build">Build your app</a>
+      <a class="btn" href="cv.pdf">Download CV</a>
+    </div>
+  </div>
+  <figure>
+    <img src="photo.jpg" alt="Portrait of Samir Abilhasanli" width="720" height="720">
+    <figcaption>Baku, Azerbaijan</figcaption>
+  </figure>
+</div></header>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><h2>Shipped: Vein</h2><p>A music player I founded and run. One codebase, live on five platforms.</p></div>
+  <div class="vein">
+    <figure>
+      <img src="vein.jpg" alt="Vein on a computer, the now playing screen with a waveform seek bar" width="1469" height="828" loading="lazy">
+      <figcaption>Vein on Windows, the now playing screen</figcaption>
+    </figure>
+    <div>
+      <p>A player for the songs you already own, with radio, podcasts, lyrics and rooms to listen together with friends. No account needed for the library.</p>
+      <p>I lead the product: roadmap, specs, design reviews, testing and store releases. AI writes the Flutter and Firebase code.</p>
+      <p>Website: <a href="https://veinmusic.app">veinmusic.app</a></p>
+      <table>
+        <thead><tr><th>Platform</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://play.google.com/store/apps/details?id=abyssal.works.vein">Android, Google Play</a></td><td><span class="ok">Live</span></td></tr>
+          <tr><td><a href="https://apps.apple.com/app/id6828825988">iPhone and iPad, App Store</a></td><td><span class="ok">Live</span></td></tr>
+          <tr><td><a href="https://veinmusic.app">Windows</a></td><td><span class="ok">Live</span></td></tr>
+          <tr><td><a href="https://veinmusic.app">Linux</a></td><td><span class="ok">Live</span></td></tr>
+          <tr><td><a href="https://web.veinmusic.app">Web</a></td><td><span class="ok">Live</span></td></tr>
+          <tr><td>Mac</td><td><span class="wait">Next</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="scroll" style="margin-top:44px">
+  <table class="stack">
+    <thead><tr><th>Product</th><th>My role</th><th>What it is</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><th>Heyo</th><td>Founder, OneCubeStudio</td><td>An end-to-end encrypted chat app with private rooms, voice rooms and presence, sharing one account with Vein.</td><td><span class="wait">Planning</span></td></tr>
+      <tr><th>Mochi AI</th><td>Co-founder, technical side</td><td>An AI app for iOS and the web.</td><td><span class="ok">Since Sep 2026</span></td></tr>
+      <tr><th>OneCubeStudio</th><td>Founder</td><td>My independent studio. One shared account, friends list and inbox across every app.</td><td><span class="ok">Running</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2>Case study: an AI workspace for analysts</h2><p>At the Innovation and Digital Development Agency.</p></div>
+  <div class="figs">
+    <div><strong>22</strong>skills that write each document in the agency's format</div>
+    <div><strong>17</strong>agents that check the work against the rules</div>
+    <div><strong>12+</strong>analysts working with it</div>
+  </div>
+  <div class="psr">
+    <div><b>Problem</b><p>Analysts repeated the same work for every service: AS-IS notes, BRDs, BPMN models and API test notes, each written from scratch.</p></div>
+    <div><b>What I built</b><p>A shared Claude Code workspace for the team, kept in one place with GitHub Actions.</p></div>
+    <div><b>Result</b><p>At least 12 analysts work with it.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Government and client projects</h2><p>Public services and business systems I specified, owned or analysed.</p></div>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Project</th><th>Client</th><th>My role</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><th>myGov services</th><td>IDDA</td><td>Service designer</td><td>6 services finished and 13 in progress on Azerbaijan's government portal, from AS-IS analysis to BRD.</td></tr>
+      <tr><th>AYNA portal</th><td>Land Transport Agency, via Azsoftware</td><td>Product owner, BA</td><td>The agency's single e-services portal.</td></tr>
+      <tr><th>E-Qaimə</th><td>Land Transport Agency, via Azsoftware</td><td>Product owner, BA</td><td>The electronic waybill subsystem of AYNA, used to monitor domestic freight.</td></tr>
+      <tr><th>E-Formulyar</th><td>Land Transport Agency, via Azsoftware</td><td>Product owner, BA</td><td>A mobile app for carriers to fill in trip forms electronically, as the law requires.</td></tr>
+      <tr><th>SafeIz and IdeaBank</th><td>AzCon Holding, via Azsoftware</td><td>BA, project manager</td><td>Security incident reporting, and a system for collecting and rating ideas.</td></tr>
+      <tr><th>Canscreen</th><td>Azsoftware</td><td>BA</td><td>A web platform that digitises hiring and automates first screening.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<section class="band offer" id="build"><div class="wrap">
+  <div class="head"><h2>Need an app? Here are the acceptance criteria.</h2><p>You bring the idea. These are the steps it passes before you get a working product in the store.</p></div>
+  <ul class="ac">
+    <li><i class="box"></i><b>Idea</b><span>We agree who it's for, what it must do and what can wait, in one workshop.</span></li>
+    <li><i class="box"></i><b>Spec</b><span>You sign off user stories, process models and acceptance criteria.</span></li>
+    <li><i class="box"></i><b>Design</b><span>You click through wireframes and screens before any code is written.</span></li>
+    <li><i class="box"></i><b>Build</b><span>AI writes the code. I run the product, review every change and test it.</span></li>
+    <li><i class="box"></i><b>Launch</b><span>Store listings, release, and fixes after launch.</span></li>
+  </ul>
+  <p class="note">I'm a product owner, not a programmer. AI writes the code, and I own the spec, the quality and the release. That's how Vein ships on five platforms.</p>
+  <div class="row" style="margin-top:24px"><a class="btn go" href="#contact">Tell me about your idea</a></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <div class="head"><h2>Change log</h2><p>Where I've worked, newest first.</p></div>
+  <div class="scroll">
+  <table class="log">
+    <tr><td>Jul 2026 to now</td><td><h3>Service Designer <span>· Innovation and Digital Development Agency</span></h3><ul><li>Own 6 finished myGov services and 13 more in progress, from AS-IS to BRD.</li><li>Model AS-IS and TO-BE processes in BPMN, run workshops with agencies, test APIs in Postman and review Figma mockups.</li><li>Built the team's Claude Code workspace, used by at least 12 analysts.</li></ul></td></tr>
+    <tr><td>Jul 2026 to now</td><td><h3>Founder, Product Lead for Vein <span>· OneCubeStudio</span></h3><ul><li>Run Vein from roadmap to release on Android, iPhone, Windows, Linux and the web, and plan the Heyo chat app.</li></ul></td></tr>
+    <tr><td>Sep 2026 to now</td><td><h3>Co-Founder <span>· Mochi AI</span></h3><ul><li>Lead the technical side of the iOS and web app.</li></ul></td></tr>
+    <tr><td>Feb 2026 to now</td><td><h3>Teacher <span>· Azerbaijan Technical University</span></h3></td></tr>
+    <tr><td>Aug 2024 to Jul 2026</td><td><h3>Product Owner, Business Analyst <span>· Azsoftware</span></h3><ul><li>Product Owner, Jan to Jul 2026: led projects to launch, ran the backlog with user stories and acceptance criteria, and mentored junior BAs.</li><li>Business Analyst, May 2025 to Jan 2026, and Junior Business Analyst, Aug 2024 to Apr 2025: wrote BRDs, specs and test scenarios, supported UAT and triaged defects and change requests.</li><li>Also worked as the Jira and Confluence admin.</li></ul></td></tr>
+    <tr><td>Jan 2025 to May 2025</td><td><h3>Documentation Manager <span>· FS Code</span><span class="free">Freelance</span></h3><ul><li>Cut recurring support issues by 30% with clearer technical docs.</li></ul></td></tr>
+    <tr><td>Dec 2023 to Aug 2024</td><td><h3>Customer Service Specialist <span>· FS Code</span></h3><ul><li>Troubleshot customer WordPress sites and databases.</li></ul></td></tr>
+    <tr><td>Oct 2022 to Dec 2023</td><td><h3>Cyber Security Specialist <span>· Azerbaijan Cybersecurity Institute</span></h3><ul><li>Mentored 100+ students and raised certification pass rates by 20% with new lab tasks and teaching.</li></ul></td></tr>
+    <tr><td>Mar 2021 to Jul 2021</td><td><h3>IT Infrastructure Specialist <span>· Ege Hospital and PITS Technology Solutions</span></h3><ul><li>Kept hospital systems at 98% uptime by speeding up how technical issues were resolved.</li></ul></td></tr>
+  </table>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap cols">
+  <div><h3>Skills</h3><ul><li>Requirements and BRD writing</li><li>BPMN process modeling</li><li>Technical specs and wireframes</li><li>REST API testing with Postman and Swagger</li><li>Jira, Jira Service Management, Confluence and Notion, including admin and workspace setup</li><li>Workshops and stakeholder alignment</li></ul></div>
+  <div><h3>Education</h3><ul><li>Master's, Cybersecurity<small>SABAH groups, 2023 to 2025</small></li><li>Bachelor's, Information Security<small>Azerbaijan Technical University, 2019 to 2023</small></li><li>System Administration<small>Code Academy, 2021 to 2022</small></li><li>Six Sigma White Belt<small>Certification</small></li></ul></div>
+  <div><h3>Languages</h3><ul><li>Azerbaijani<small>Native</small></li><li>Turkish<small>Native or bilingual</small></li><li>English<small>Full professional</small></li><li>Japanese<small>Elementary</small></li></ul></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Hiring for a BA, product owner or service design role? Have an app idea? Write to me.</p>
+  <div class="row">
+    <a class="btn go" href="mailto:samirabilhasanli@gmail.com">samirabilhasanli@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/samirabilhasanli">LinkedIn</a>
+    <a class="btn" href="cv.pdf">Download CV</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Samir Abilhasanli · OneCubeStudio</div></footer>
+</body>
+</html>
