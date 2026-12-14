@@ -236,14 +236,16 @@ svg.v{display:none;max-width:420px;margin-inline:auto}
 .contact h2 .dot{color:var(--nroute)}
 .contact p{font-size:var(--s3);max-width:34em;margin-bottom:26px;color:var(--nsoft)}
 .contact .btn:hover{background:var(--nink);color:var(--night);border-color:var(--nink)}
-.contact .btn.go{background:var(--nroute);border-color:var(--nroute);color:var(--night)}
-.contact .btn.go:hover{background:var(--nink);border-color:var(--nink)}
-.contact .addr{gap:10px}
-.contact .addr .cl{display:inline-flex;align-items:center;gap:6px;font-size:var(--s1);color:var(--nsoft);border-left:1px solid var(--nline);padding-left:10px}
-.contact .addr .cp{width:14px;height:14px}
-.contact .addr .cl b{font-weight:600}
-.contact .addr.done .cl{color:var(--nroute)}
-.contact .addr:hover .cl{color:var(--night);border-color:var(--night)}
+.mail{position:relative}
+.mail summary{list-style:none;cursor:pointer;background:var(--nroute);border-color:var(--nroute);color:var(--night);display:inline-flex;align-items:center;gap:10px}
+.mail summary::-webkit-details-marker{display:none}
+.mail .chev{width:14px;height:14px;flex:none;transition:transform .2s var(--ease)}
+.mail[open] .chev{transform:rotate(180deg)}
+.mail .menu{position:absolute;left:0;bottom:calc(100% + 8px);z-index:4;min-width:100%;background:var(--npanel);border:1px solid var(--nline);border-radius:14px;padding:6px;display:grid}
+.mail .menu a,.mail .menu button{display:block;text-align:left;padding:10px 14px;border-radius:9px;text-decoration:none;background:none;border:0;cursor:pointer;color:var(--nink);font:inherit}
+.mail .menu b{font-weight:inherit}
+.mail .menu a:hover,.mail .menu button:hover{background:var(--nline)}
+.mail .menu .done{color:var(--nroute)}
 footer{background:var(--night);color:var(--nsoft);padding:22px max(5vw,18px) calc(22px + env(safe-area-inset-bottom));font-size:var(--s1);border-top:1px solid var(--nline)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer button{background:none;border:0;padding:0;cursor:pointer;color:var(--nsoft);text-decoration:underline;text-underline-offset:4px}
@@ -461,8 +463,13 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
     <h2>Let’s talk</h2>
     <p>Hiring for a BA, product owner or service design role? Have an app idea? Write to me.</p>
     <div class="row">
-      <a class="btn go" href="mailto:samirabilhasanli@gmail.com">Send me an email</a>
-      <button class="btn addr" type="button" data-copy aria-label="Copy email address samirabilhasanli@gmail.com">samirabilhasanli@gmail.com<span class="cl"><svg class="cp" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><b>Copy address</b></span></button>
+      <details class="mail">
+        <summary class="btn" aria-label="Email options for samirabilhasanli@gmail.com">samirabilhasanli@gmail.com<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 9l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <div class="menu">
+          <a href="mailto:samirabilhasanli@gmail.com">Send email</a>
+          <button type="button" data-copy><b>Copy address</b></button>
+        </div>
+      </details>
       <a class="btn" href="https://www.linkedin.com/in/samirabilhasanli">LinkedIn ↗</a>
       <a class="btn" href="cv.pdf">Download CV ↓</a>
     </div>
@@ -603,10 +610,11 @@ for(const d of $$('dialog')){d.addEventListener('click',e=>{if(e.target===d||e.t
 /* email */
 const EMAIL='samirabilhasanli@gmail.com';
 const copy=async()=>{let ok=false;try{await navigator.clipboard.writeText(EMAIL);ok=true}catch(e){const t=document.createElement('textarea');t.value=EMAIL;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{ok=document.execCommand('copy')}catch(_){}t.remove()}
- const btn=$('[data-copy]'),lab=btn.querySelector('.cl b');
+ const btn=$('[data-copy]'),lab=btn.querySelector('b');
  if(ok){btn.classList.add('done');lab.textContent='Copied';toast('Email address copied');clearTimeout(copy.t);copy.t=setTimeout(()=>{btn.classList.remove('done');lab.textContent='Copy address'},2200)}
  else toast('Copy failed. The address is '+EMAIL)};
-$('[data-copy]').addEventListener('click',copy);
+$('[data-copy]').addEventListener('click',()=>{copy();setTimeout(()=>{$('.mail').open=false},900)});
+document.addEventListener('click',e=>{const m=$('.mail');if(m.open&&!m.contains(e.target))m.open=false});
 
 /* shortcuts */
 const kd=$('#keys');
