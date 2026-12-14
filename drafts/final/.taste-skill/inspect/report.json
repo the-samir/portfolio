@@ -1,0 +1,2783 @@
+{
+ "url": "/home/user/portfolio/drafts/final/index.html",
+ "at": "2026-12-14T07:05:45.427Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.61,
+    0.38,
+    0.48,
+    0.39,
+    0.67,
+    0.84,
+    0.33,
+    0.54,
+    0.83
+   ],
+   "motion": {
+    "elements": 40,
+    "css": 11,
+    "transitions": 29,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7658,
+     "screens": 8.5,
+     "words": 1000,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 14,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "vein.jpg",
+      "phone-now.jpg",
+      "phone-lyrics.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Samir Abilhasanli.",
+     "words": 2,
+     "chars": 18,
+     "lines": 1,
+     "size": 128,
+     "vw": 8.9,
+     "font": "Overpass",
+     "weight": 800,
+     "tracking": -0.035,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.86,
+     "top": 137,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Samir Abilhasanli.",
+     "words": 2,
+     "lines": 1,
+     "size": 128,
+     "font": "Overpass"
+    },
+    "headings": [
+     {
+      "text": "Samir Abilhasanli.",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
+      "size": 128,
+      "vw": 8.9,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 137,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected work",
+      "words": 2,
+      "chars": 13,
+      "lines": 2,
+      "size": 50,
+      "vw": 3.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 1069,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "myGov services",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 1102,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "AYNA e-services portal",
+      "words": 3,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 1491,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "e-ƏNQ",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 1818,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "E-Formulyar",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 2172,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "SafeIz",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 2499,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "IdeaBank",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 2833,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Canscreen",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 3136,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "An AI workspace for analysts",
+      "words": 5,
+      "chars": 28,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.62,
+      "top": 3438,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "22",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.05,
+      "top": 3609,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "17",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.05,
+      "top": 3677,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "12+",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 3698,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Vein.",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 112,
+      "vw": 7.8,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 4164,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The route so far",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 50,
+      "vw": 3.5,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 5521,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Let’s talk.",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 112,
+      "vw": 7.8,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.66,
+      "top": 7217,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "IBM Plex Sans",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Overpass",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      21,
+      36,
+      50,
+      60,
+      112,
+      128
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "IBM Plex Sans",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.2
+     },
+     "measureChars": 57,
+     "max": {
+      "size": 128,
+      "vw": 8.9,
+      "font": "Overpass",
+      "text": "Samir Abilhasanli"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Product owner, BA · Azsoftware",
+      "above": "AYNA e-services portal",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1462
+     },
+     {
+      "text": "Product owner, BA · Azsoftware",
+      "above": "e-ƏNQ",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 1789
+     },
+     {
+      "text": "Product owner, BA · Azsoftware",
+      "above": "E-Formulyar",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2143
+     },
+     {
+      "text": "BA, project manager · Azsoftware",
+      "above": "SafeIz",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2471
+     },
+     {
+      "text": "BA, project manager · Azsoftware",
+      "above": "IdeaBank",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 2805
+     },
+     {
+      "text": "BA · Azsoftware",
+      "above": "Canscreen",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3107
+     },
+     {
+      "text": "What I built",
+      "above": "22",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3589
+     },
+     {
+      "text": "skills",
+      "above": "17",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 17,
+      "top": 3617
+     },
+     {
+      "text": "Result",
+      "above": "12+",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3677
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f3f0",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.15,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fbfaf8",
+       "top": 311,
+       "hsl": {
+        "h": 40,
+        "s": 0.27,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#0c1420",
+       "top": 4063,
+       "hsl": {
+        "h": 216,
+        "s": 0.45,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#ebe8e1",
+       "top": 6658,
+       "hsl": {
+        "h": 42,
+        "s": 0.2,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5b5a56",
+       "share": 0.57
+      },
+      {
+       "color": "#141518",
+       "share": 0.19
+      },
+      {
+       "color": "#9eaabb",
+       "share": 0.13
+      },
+      {
+       "color": "#e9edf2",
+       "share": 0.05
+      },
+      {
+       "color": "#f4f3f0",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#7a1f2e",
+      "hsl": {
+       "h": 350,
+       "s": 0.59,
+       "l": 0.3
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Hire me",
+      "Build your app",
+      "CV",
+      "Pause"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.ring → oklab(0.765893 0.102031 0.0162868 / 0.0232959) 0px 0px 0px 1.8119px"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 12,
+     "hairlineSamples": [
+      "nav 1440px",
+      "article#p-ayna.proj 888px",
+      "article#p-eanq.proj 888px",
+      "article#p-formulyar.proj 888px",
+      "article#p-safeiz.proj 888px"
+     ],
+     "outlinedBoxes": 18,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 24,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 7,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1431
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 4881
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.2
+     }
+    ],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "ibm plex sans",
+     "overpass"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7658,
+    "margins": {
+     "left": 100,
+     "right": 100
+    },
+    "sections": [
+     {
+      "sel": "header#top.band.hero",
+      "tag": "header",
+      "top": 65,
+      "height": 904,
+      "words": 101,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Samir Abilhasanli",
+       "size": 128,
+       "tag": "h1"
+      },
+      "left": 100,
+      "right": 129,
+      "textLeft": 100,
+      "textRight": 146,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.band.work",
+      "tag": "section",
+      "top": 969,
+      "height": 3094,
+      "words": 257,
+      "media": 7,
+      "middle": 131,
+      "heading": {
+       "text": "Selected work",
+       "size": 50,
+       "tag": "h2"
+      },
+      "left": 100,
+      "right": 123,
+      "textLeft": 100,
+      "textRight": 141,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#vein.band.vein",
+      "tag": "section",
+      "top": 4063,
+      "height": 1093,
+      "words": 145,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Vein",
+       "size": 112,
+       "tag": "h2"
+      },
+      "left": 100,
+      "right": 93,
+      "textLeft": 100,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.band",
+      "tag": "section",
+      "top": 5156,
+      "height": 264,
+      "words": 39,
+      "media": 0,
+      "middle": 73,
+      "heading": null,
+      "left": 136,
+      "right": 159,
+      "textLeft": 136,
+      "textRight": 159,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.band",
+      "tag": "section",
+      "top": 5420,
+      "height": 1696,
+      "words": 362,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The route so far",
+       "size": 50,
+       "tag": "h2"
+      },
+      "left": 100,
+      "right": 104,
+      "textLeft": 100,
+      "textRight": 104,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.band.contact",
+      "tag": "section",
+      "top": 7116,
+      "height": 474,
+      "words": 38,
+      "media": 0,
+      "middle": 138,
+      "heading": {
+       "text": "Let’s talk",
+       "size": 112,
+       "tag": "h2"
+      },
+      "left": 166,
+      "right": 373,
+      "textLeft": 166,
+      "textRight": 373,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Samir Abilhasanli.",
+      "size": 128,
+      "top": 137,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 452,
+      "n": 13
+     },
+     {
+      "x": 100,
+      "n": 10
+     },
+     {
+      "x": 524,
+      "n": 3
+     },
+     {
+      "x": 136,
+      "n": 2
+     },
+     {
+      "x": 392,
+      "n": 2
+     },
+     {
+      "x": 948,
+      "n": 2
+     },
+     {
+      "x": 477,
+      "n": 1
+     },
+     {
+      "x": 511,
+      "n": 1
+     },
+     {
+      "x": 537,
+      "n": 1
+     },
+     {
+      "x": 773,
+      "n": 1
+     },
+     {
+      "x": 935,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 37,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.07,
+    "voidBox": {
+     "x": 1320,
+     "y": 120,
+     "w": 120,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.74,
+    0.47,
+    0.49,
+    0.61,
+    0.93,
+    0.92,
+    0.43,
+    0.52,
+    0.96
+   ],
+   "motion": {
+    "elements": 39,
+    "css": 11,
+    "transitions": 28,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 8939,
+     "screens": 8.7,
+     "words": 1000,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 14,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "vein.jpg",
+      "phone-now.jpg",
+      "phone-lyrics.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Samir Abilhasanli.",
+     "words": 2,
+     "chars": 18,
+     "lines": 1,
+     "size": 69.1,
+     "vw": 9,
+     "font": "Overpass",
+     "weight": 800,
+     "tracking": -0.035,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 103,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Samir Abilhasanli.",
+     "words": 2,
+     "lines": 1,
+     "size": 69.1,
+     "font": "Overpass"
+    },
+    "headings": [
+     {
+      "text": "Samir Abilhasanli.",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 103,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected work",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32.3,
+      "vw": 4.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1147,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "myGov services",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1464,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "AYNA e-services portal",
+      "words": 3,
+      "chars": 22,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1817,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "e-ƏNQ",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2110,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "E-Formulyar",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2430,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "SafeIz",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2723,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "IdeaBank",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3022,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Canscreen",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3296,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "An AI workspace for analysts",
+      "words": 5,
+      "chars": 28,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3569,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "22",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.06,
+      "top": 3906,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "17",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.06,
+      "top": 3906,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "12+",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 4133,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Vein.",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 61.4,
+      "vw": 8,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4391,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The route so far",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 32.3,
+      "vw": 4.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6187,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Let’s talk.",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 61.4,
+      "vw": 8,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.67,
+      "top": 8540,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "IBM Plex Sans",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Overpass",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      21,
+      26,
+      32,
+      40,
+      61,
+      69
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "IBM Plex Sans",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.2
+     },
+     "measureChars": 81,
+     "max": {
+      "size": 69.1,
+      "vw": 9,
+      "font": "Overpass",
+      "text": "Samir Abilhasanli"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "What I built",
+      "above": "22",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3883
+     },
+     {
+      "text": "What I built",
+      "above": "17",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 3883
+     },
+     {
+      "text": "Result",
+      "above": "12+",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 4109
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f3f0",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.15,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fbfaf8",
+       "top": 563,
+       "hsl": {
+        "h": 40,
+        "s": 0.27,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#0c1420",
+       "top": 4338,
+       "hsl": {
+        "h": 216,
+        "s": 0.45,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#ebe8e1",
+       "top": 7757,
+       "hsl": {
+        "h": 42,
+        "s": 0.2,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5b5a56",
+       "share": 0.57
+      },
+      {
+       "color": "#141518",
+       "share": 0.19
+      },
+      {
+       "color": "#9eaabb",
+       "share": 0.13
+      },
+      {
+       "color": "#e9edf2",
+       "share": 0.05
+      },
+      {
+       "color": "#f4f3f0",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#7a1f2e",
+      "hsl": {
+       "h": 350,
+       "s": 0.59,
+       "l": 0.3
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Hire me",
+      "Build your app",
+      "CV",
+      "Pause"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.ring → oklab(0.765893 0.102031 0.0162868 / 0.0646525) 0px 0px 0px 5.02852px"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 12,
+     "hairlineSamples": [
+      "nav 768px",
+      "article#p-ayna.proj 691px",
+      "article#p-eanq.proj 691px",
+      "article#p-formulyar.proj 691px",
+      "article#p-safeiz.proj 691px"
+     ],
+     "outlinedBoxes": 18,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 23,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5447
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.22
+     }
+    ],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "ibm plex sans",
+     "overpass"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 8939,
+    "margins": {
+     "left": 38,
+     "right": 38
+    },
+    "sections": [
+     {
+      "sel": "header#top.band.hero",
+      "tag": "header",
+      "top": 65,
+      "height": 1028,
+      "words": 101,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Samir Abilhasanli",
+       "size": 69,
+       "tag": "h1"
+      },
+      "left": 38,
+      "right": 56,
+      "textLeft": 38,
+      "textRight": 73,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.band.work",
+      "tag": "section",
+      "top": 1093,
+      "height": 3245,
+      "words": 257,
+      "media": 7,
+      "middle": 0,
+      "heading": {
+       "text": "Selected work",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 55,
+      "textLeft": 38,
+      "textRight": 81,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#vein.band.vein",
+      "tag": "section",
+      "top": 4338,
+      "height": 1543,
+      "words": 145,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Vein",
+       "size": 61,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 31,
+      "textLeft": 38,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.band",
+      "tag": "section",
+      "top": 5881,
+      "height": 252,
+      "words": 39,
+      "media": 0,
+      "middle": 66,
+      "heading": null,
+      "left": 61,
+      "right": 84,
+      "textLeft": 61,
+      "textRight": 84,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.band",
+      "tag": "section",
+      "top": 6133,
+      "height": 2353,
+      "words": 362,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The route so far",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 39,
+      "textLeft": 38,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.band.contact",
+      "tag": "section",
+      "top": 8486,
+      "height": 385,
+      "words": 38,
+      "media": 0,
+      "middle": 64,
+      "heading": {
+       "text": "Let’s talk",
+       "size": 61,
+       "tag": "h2"
+      },
+      "left": 64,
+      "right": 54,
+      "textLeft": 64,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Samir Abilhasanli.",
+      "size": 69,
+      "top": 103,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 38,
+      "n": 24
+     },
+     {
+      "x": 56,
+      "n": 6
+     },
+     {
+      "x": 400,
+      "n": 4
+     },
+     {
+      "x": 215,
+      "n": 2
+     },
+     {
+      "x": 76,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 37,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.61,
+    0.69,
+    0.69,
+    0.68,
+    0.58,
+    0.71,
+    0.66,
+    0.87,
+    1,
+    1,
+    0.68,
+    0.48
+   ],
+   "motion": {
+    "elements": 35,
+    "css": 11,
+    "transitions": 24,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 12839,
+     "screens": 15.2,
+     "words": 955,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 14,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "vein.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Samir Abilhasanli.",
+     "words": 2,
+     "chars": 18,
+     "lines": 2,
+     "size": 52,
+     "vw": 13.3,
+     "font": "Overpass",
+     "weight": 800,
+     "tracking": -0.035,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 101,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Samir Abilhasanli.",
+     "words": 2,
+     "lines": 2,
+     "size": 52,
+     "font": "Overpass"
+    },
+    "headings": [
+     {
+      "text": "Samir Abilhasanli.",
+      "words": 2,
+      "chars": 18,
+      "lines": 2,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.035,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 101,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected work",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1547,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "myGov services",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1958,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "AYNA e-services portal",
+      "words": 3,
+      "chars": 22,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2599,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "e-ƏNQ",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3061,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "E-Formulyar",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3577,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "SafeIz",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4039,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "IdeaBank",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4571,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Canscreen",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5116,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "An AI workspace for analysts",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.005,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5682,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "22",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 6105,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "17",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.13,
+      "top": 6105,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "12+",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.19,
+      "top": 6386,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Vein.",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6633,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The route so far",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.015,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8976,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Let’s talk.",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 52,
+      "vw": 13.3,
+      "font": "Overpass",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 12388,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "IBM Plex Sans",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Overpass",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      21,
+      26,
+      32,
+      40,
+      52
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "IBM Plex Sans",
+      "size": 17,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 14.9
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 52,
+      "vw": 13.3,
+      "font": "Overpass",
+      "text": "Samir Abilhasanli"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "What I built",
+      "above": "22",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6081
+     },
+     {
+      "text": "What I built",
+      "above": "17",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6081
+     },
+     {
+      "text": "Result",
+      "above": "12+",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 6362
+     },
+     {
+      "text": "Your ideastarts here",
+      "above": "Let’s talk.",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 17,
+      "top": 12230
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f3f0",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.15,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#fbfaf8",
+       "top": 537,
+       "hsl": {
+        "h": 40,
+        "s": 0.27,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#0c1420",
+       "top": 6585,
+       "hsl": {
+        "h": 216,
+        "s": 0.45,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#141518",
+       "top": 8607,
+       "hsl": {
+        "h": 225,
+        "s": 0.09,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#ebe8e1",
+       "top": 11163,
+       "hsl": {
+        "h": 42,
+        "s": 0.2,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5b5a56",
+       "share": 0.55
+      },
+      {
+       "color": "#141518",
+       "share": 0.2
+      },
+      {
+       "color": "#9eaabb",
+       "share": 0.14
+      },
+      {
+       "color": "#e9edf2",
+       "share": 0.05
+      },
+      {
+       "color": "#f4f3f0",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#7a1f2e",
+      "hsl": {
+       "h": 350,
+       "s": 0.59,
+       "l": 0.3
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Hire me",
+      "Build your app",
+      "CV",
+      "Pause"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.ring → oklab(0.765893 0.102031 0.0162868 / 0.178621) 0px 0px 0px 13.8927px"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 12,
+     "hairlineSamples": [
+      "nav 390px",
+      "article#p-ayna.proj 351px",
+      "article#p-eanq.proj 351px",
+      "article#p-formulyar.proj 351px",
+      "article#p-safeiz.proj 351px"
+     ],
+     "outlinedBoxes": 18,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 21,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 12,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "svg",
+      "ratio": 0.18
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "ibm plex sans",
+     "overpass"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 12839,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "header#top.band.hero",
+      "tag": "header",
+      "top": 65,
+      "height": 1434,
+      "words": 66,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Samir Abilhasanli",
+       "size": 52,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 37,
+      "textLeft": 20,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.band.work",
+      "tag": "section",
+      "top": 1499,
+      "height": 5086,
+      "words": 257,
+      "media": 7,
+      "middle": 0,
+      "heading": {
+       "text": "Selected work",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 21,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#vein.band.vein",
+      "tag": "section",
+      "top": 6585,
+      "height": 1974,
+      "words": 145,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Vein",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 16,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.band",
+      "tag": "section",
+      "top": 8559,
+      "height": 369,
+      "words": 39,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 42,
+      "right": 45,
+      "textLeft": 42,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.band",
+      "tag": "section",
+      "top": 8928,
+      "height": 3254,
+      "words": 362,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The route so far",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 21,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.band.contact",
+      "tag": "section",
+      "top": 12182,
+      "height": 555,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Let’s talk",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 62,
+      "textLeft": 20,
+      "textRight": 62,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Samir Abilhasanli.",
+      "size": 52,
+      "top": 101,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 28
+     },
+     {
+      "x": 37,
+      "n": 7
+     },
+     {
+      "x": 57,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 36,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "9 eyebrow/kicker label(s) above headings: \"Product owner, BA · Azsoftware\" above \"AYNA e-services portal\"; \"Product owner, BA · Azsoftware\" above \"e-ƏNQ\"; \"Product owner, BA · Azsoftware\" above \"E-Formulyar\"; \"BA, project manager · Azsoftware\" above \"SafeIz\"; \"BA, project manager · Azsoftware\" above \"IdeaBank\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "1 box-shadow(s) on elements at rest: div.ring → oklab(0.765893 0.102031 0.0162868 / 0.0232959) 0px 0px 0px 1.8119px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "12 thin rule(s)/divider line(s): nav 1440px | article#p-ayna.proj 888px | article#p-eanq.proj 888px | article#p-formulyar.proj 888px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "18 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid."
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (section #fbfaf8, section #ebe8e1).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (6.2:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 3 picture(s) on the page (3 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "untitled-section",
+   "width": 1440,
+   "message": "A section carries text but no heading: section.band at 5156px.",
+   "fix": "Name it with a short heading unless it is the continuation of the section above.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "long-pin",
+   "width": 1440,
+   "message": "The same large text stays on screen for 3 screens in a row: \"Selected work\"",
+   "fix": "A pinned element earns two screens, and something must change at each. Shorten the run or give every screen its own content."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/user/portfolio/drafts/final/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/desktop-page-01.jpg",
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/desktop-page-02.jpg",
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/user/portfolio/drafts/final/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/tablet-page-01.jpg",
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/user/portfolio/drafts/final/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/mobile-page-01.jpg",
+    "/home/user/portfolio/drafts/final/.taste-skill/inspect/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
