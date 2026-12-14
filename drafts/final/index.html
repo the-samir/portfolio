@@ -278,7 +278,16 @@ footer button{background:none;border:0;padding:0;cursor:pointer;color:var(--nsof
 .case .links{display:flex;flex-wrap:wrap;gap:10px}
 .case .mini{margin-top:0}
 .case .flow2{margin-top:0}
-@media (prefers-reduced-motion:no-preference){.case[open] .sheet{animation:slide .38s var(--ease)}@keyframes slide{from{transform:translateX(40px);opacity:0}}}
+@media (prefers-reduced-motion:no-preference){
+ .case[open] .sheet{animation:slidein .42s var(--ease)}
+ .case[open]::backdrop{animation:fadein .35s ease-out}
+ .case.closing .sheet{animation:slideout .3s cubic-bezier(.5,0,.75,0) forwards}
+ .case.closing::backdrop{animation:fadeout .3s ease-in forwards}
+ @keyframes slidein{from{transform:translateX(100%)}}
+ @keyframes slideout{to{transform:translateX(100%)}}
+ @keyframes fadein{from{opacity:0}}
+ @keyframes fadeout{to{opacity:0}}
+}
 /* dialogs */
 dialog{border:0;padding:0;background:none;color:var(--ink);max-width:min(94vw,1200px)}
 dialog::backdrop{background:var(--night);opacity:.86}
@@ -472,7 +481,7 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
     <li class="now"><div class="when">Jul 2026 to now</div><div><h3>Service Designer <span>· Innovation and Digital Development Agency</span></h3><ul><li>Own 19 myGov services, from AS-IS to BRD.</li><li>Model AS-IS and TO-BE processes in BPMN, run workshops with agencies, test APIs in Postman and review Figma mockups.</li><li>Built the team’s Claude Code workspace, used by at least 12 analysts.</li></ul></div></li>
     <li class="now"><div class="when">Jul 2026 to now</div><div><h3>Founder, Product Lead for Vein <span>· OneCubeStudio</span></h3><ul><li>Run Vein from roadmap to release on Android, iPhone, Windows, Linux and the web, and plan the Heyo chat app.</li></ul></div></li>
     <li class="now"><div class="when">Sep 2026 to now</div><div><h3>Co-Founder <span>· Mochi AI</span></h3><ul><li>Lead the technical side of the iOS and web app.</li></ul></div></li>
-    <li class="now"><div class="when">Feb 2026 to now</div><div><h3>Teacher <span>· Azerbaijan Technical University</span></h3></div></li>
+    <li class="now"><div class="when">Feb to Jul 2026, Sep 2026 to now</div><div><h3>Teacher <span>· Azerbaijan Technical University</span></h3></div></li>
     <li><div class="when">Aug 2024 to Jul 2026</div><div><h3>Product Owner, Business Analyst <span>· Azsoftware</span></h3><ul><li>Product Owner, Jan to Jul 2026: led projects to launch, ran the backlog with user stories and acceptance criteria, and mentored junior BAs.</li><li>Business Analyst, May 2025 to Jan 2026, and Junior Business Analyst, Aug 2024 to Apr 2025: wrote BRDs, specs and test scenarios, supported UAT and triaged defects and change requests.</li><li>Also worked as the Jira and Confluence admin.</li></ul></div></li>
     <li><div class="when">Jan 2025 to May 2025</div><div><h3>Documentation Manager <span>· FS Code</span><span class="free">Freelance</span></h3><ul><li>Cut recurring support issues by 30% with clearer technical docs.</li></ul></div></li>
     <li><div class="when">Dec 2023 to Aug 2024</div><div><h3>Customer Service Specialist <span>· FS Code</span></h3><ul><li>Troubleshot customer WordPress sites and databases.</li></ul></div></li>
@@ -642,7 +651,7 @@ addEventListener('scroll',()=>{spy();spy2()},{passive:true});spy();spy2();
 /* lightbox */
 const lb=$('#lb');
 for(const b of $$('[data-zoom]'))b.addEventListener('click',()=>{$('#lbi').src=b.dataset.zoom;$('#lbi').alt=b.querySelector('img').alt;$('#lbc').textContent=b.dataset.cap;lb.showModal()});
-for(const d of $$('dialog')){d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()})}
+for(const d of $$('dialog')){d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.id==='case'?closeCase():d.close()})}
 
 /* project sheets */
 const AZ='https://azsoftware.az/projects/';
@@ -676,9 +685,30 @@ function showCase(i){
  try{history.replaceState(null,'','#case-'+k)}catch(e){}
 }
 for(const b of $$('.proj .open'))b.addEventListener('click',()=>{showCase(order.indexOf(b.dataset.case));cs.showModal()});
-$('#cprev').addEventListener('click',()=>showCase(ci-1));
-$('#cnext').addEventListener('click',()=>showCase(ci+1));
-document.addEventListener('keydown',e=>{if(!cs.open||lb.open)return;if(e.key==='ArrowRight'){e.preventDefault();showCase(ci+1)}if(e.key==='ArrowLeft'){e.preventDefault();showCase(ci-1)}});
+let swapping=false;
+async function swap(i,dir){
+ if(reduce||!cb.animate){showCase(i);return}
+ if(swapping)return;swapping=true;
+ try{
+  await cb.animate([{opacity:1,transform:'none'},{opacity:0,transform:`translateX(${-dir*36}px)`}],{duration:170,easing:'ease-in',fill:'forwards'}).finished;
+  showCase(i);
+  await cb.animate([{opacity:0,transform:`translateX(${dir*36}px)`},{opacity:1,transform:'none'}],{duration:280,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'}).finished;
+ } finally {cb.getAnimations().forEach(a=>a.cancel());swapping=false}
+}
+function closeCase(){
+ if(!cs.open||cs.classList.contains('closing'))return;
+ if(reduce){cs.close();return}
+ cs.classList.add('closing');
+ const sh=cs.querySelector('.sheet');
+ const done=()=>{clearTimeout(t);sh.removeEventListener('animationend',onEnd);cs.classList.remove('closing');cs.close()};
+ const onEnd=e=>{if(e.target===sh)done()};
+ const t=setTimeout(done,450);
+ sh.addEventListener('animationend',onEnd);
+}
+cs.addEventListener('cancel',e=>{e.preventDefault();closeCase()});
+$('#cprev').addEventListener('click',()=>swap(ci-1,-1));
+$('#cnext').addEventListener('click',()=>swap(ci+1,1));
+document.addEventListener('keydown',e=>{if(!cs.open||lb.open)return;if(e.key==='ArrowRight'){e.preventDefault();swap(ci+1,1)}if(e.key==='ArrowLeft'){e.preventDefault();swap(ci-1,-1)}});
 cs.addEventListener('close',()=>{try{history.replaceState(null,'','#work')}catch(e){}const b=$(`.proj .open[data-case="${order[ci]}"]`);b&&b.focus({preventScroll:true})});
 {const m=location.hash.match(/^#case-(\w+)/);if(m&&order.includes(m[1])){showCase(order.indexOf(m[1]));cs.showModal()}}
 
