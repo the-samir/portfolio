@@ -236,15 +236,8 @@ svg.v{display:none;max-width:420px;margin-inline:auto}
 .contact h2 .dot{color:var(--nroute)}
 .contact p{font-size:var(--s3);max-width:34em;margin-bottom:26px;color:var(--nsoft)}
 .contact .btn:hover{background:var(--nink);color:var(--night);border-color:var(--nink)}
-.mail{position:relative}
-.mail summary{list-style:none;cursor:pointer;background:var(--nroute);border-color:var(--nroute);color:var(--night)}
-.mail summary::-webkit-details-marker{display:none}
-.mail summary{display:inline-flex;align-items:center;gap:10px}
-.mail .chev{width:14px;height:14px;flex:none;transition:transform .2s var(--ease)}
-.mail[open] .chev{transform:rotate(180deg)}
-.mail .menu{position:absolute;left:0;bottom:calc(100% + 8px);z-index:4;min-width:100%;background:var(--npanel);border:1px solid var(--nline);border-radius:14px;padding:6px;display:grid}
-.mail .menu a,.mail .menu button{display:block;text-align:left;padding:10px 14px;border-radius:9px;text-decoration:none;background:none;border:0;cursor:pointer;color:var(--nink)}
-.mail .menu a:hover,.mail .menu button:hover{background:var(--nline)}
+.contact .btn.go{background:var(--nroute);border-color:var(--nroute);color:var(--night)}
+.contact .btn.go:hover{background:var(--nink);border-color:var(--nink)}
 footer{background:var(--night);color:var(--nsoft);padding:22px max(5vw,18px) calc(22px + env(safe-area-inset-bottom));font-size:var(--s1);border-top:1px solid var(--nline)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer button{background:none;border:0;padding:0;cursor:pointer;color:var(--nsoft);text-decoration:underline;text-underline-offset:4px}
@@ -463,13 +456,7 @@ kbd{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 
     <h2>Let’s talk<span class="dot">.</span></h2>
     <p>Hiring for a BA, product owner or service design role? Have an app idea? Write to me.</p>
     <div class="row">
-      <details class="mail">
-        <summary class="btn" aria-label="Email options for samirabilhasanli@gmail.com">samirabilhasanli@gmail.com<svg class="chev" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 9l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <div class="menu">
-          <button type="button" data-copy>Copy address</button>
-          <a href="mailto:samirabilhasanli@gmail.com">Open in your email app (Mail, Outlook)</a>
-        </div>
-      </details>
+      <a class="btn go" href="mailto:samirabilhasanli@gmail.com">Send me an email</a>
       <a class="btn" href="https://www.linkedin.com/in/samirabilhasanli">LinkedIn ↗</a>
       <a class="btn" href="cv.pdf">Download CV ↓</a>
     </div>
@@ -609,8 +596,6 @@ for(const d of $$('dialog')){d.addEventListener('click',e=>{if(e.target===d||e.t
 
 /* email */
 const copy=async()=>{try{await navigator.clipboard.writeText('samirabilhasanli@gmail.com');toast('Email copied')}catch(e){toast('samirabilhasanli@gmail.com')}};
-$('[data-copy]').addEventListener('click',()=>{copy();$('.mail').open=false});
-document.addEventListener('click',e=>{const m=$('.mail');if(m.open&&!m.contains(e.target))m.open=false});
 
 /* shortcuts */
 const kd=$('#keys');
