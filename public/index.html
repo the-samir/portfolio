@@ -381,7 +381,7 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
 </section>
 
 <section class="sec pad" id="work"><div class="wrap">
-  <div class="head rv"><h2>Selected work</h2><p>Public services, business systems and an AI workspace. Open any project to see the screens and what I did.</p></div>
+  <div class="head rv"><h2>Selected work</h2><p>Public services, business systems, an AI study app and an AI workspace. Open any project to see the screens and what I did.</p></div>
   <ol class="idx" id="idx"></ol>
 </div></section>
 
@@ -433,7 +433,7 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
     </div>
   </div>
   <div class="eco eco-tail">
-    <p class="eco-also rv"><span class="mono">Separate from OneCubeStudio</span> <b>Mochi AI</b>, co-founder since Sep 2026. An AI app for iOS and the web. I handled the technical side.</p>
+    <p class="eco-also rv"><span class="mono">Separate from OneCubeStudio</span> <b>Mochi AI</b>, co-founder since Sep 2026. An AI study app, live on Android and the web, iPhone next. I handled the technical side. <a href="https://mochiai.app">mochiai.app</a></p>
   </div>
 </div></section>
 
@@ -442,7 +442,7 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
   <ol class="route" id="rt">
     <li class="now"><div class="when">Jul 2026 to now</div><div><h3>Service Designer<span>Innovation and Digital Development Agency</span></h3><ul><li>Own 19 myGov services, from AS-IS to BRD.</li><li>Model AS-IS and TO-BE processes in BPMN, run workshops with agencies, test APIs in Postman and review Figma mockups.</li><li>Built the team’s Claude Code workspace, used by at least 12 analysts.</li></ul></div></li>
     <li class="now"><div class="when">Jul 2026 to now</div><div><h3>Founder, Product Lead for Vein<span>OneCubeStudio</span></h3><ul><li>Run Vein from roadmap to release on Android, iPhone, Windows, Linux and the web, and plan the Heyo chat app.</li></ul></div></li>
-    <li class="now"><div class="when">Sep 2026 to now</div><div><h3>Co-Founder<span>Mochi AI</span></h3><ul><li>Lead the technical side of the iOS and web app.</li></ul></div></li>
+    <li class="now"><div class="when">Sep 2026 to now</div><div><h3>Co-Founder<span>Mochi AI</span></h3><ul><li>Lead the technical side of the AI study app on Android, iPhone and the web.</li></ul></div></li>
     <li class="now"><div class="when">Feb to Jul 2026,<br>Sep 2026 to now</div><div><h3>Teacher<span>Azerbaijan Technical University</span></h3></div></li>
     <li><div class="when">Aug 2024 to Jul 2026</div><div><h3>Product Owner, Business Analyst<span>Azsoftware</span></h3><ul><li>Product Owner, Jan to Jul 2026: led projects to launch, ran the backlog with user stories and acceptance criteria, and mentored junior BAs.</li><li>Business Analyst, May 2025 to Jan 2026, and Junior Business Analyst, Aug 2024 to Apr 2025: wrote BRDs, specs and test scenarios, supported UAT and triaged defects and change requests.</li><li>Also worked as the Jira and Confluence admin.</li></ul></div></li>
     <li><div class="when">Jan 2025 to May 2025</div><div><h3>Documentation Manager <span class="free">Freelance</span><span>FS Code</span></h3><ul><li>Cut recurring support issues by 30% with clearer technical docs.</li></ul></div></li>
@@ -624,6 +624,7 @@ const P=[
  {k:'safeiz',t:'SafeIz',role:'BA, project manager',org:'Azsoftware',sum:'A mobile app for reporting and managing security incidents, so management hears about them in real time.',flow:'Incident|Report|?Complete?|Review',did:PM,links:[['Project page at Azsoftware',AZ+11]]},
  {k:'ideabank',t:'IdeaBank',role:'BA, project manager',org:'Azsoftware',sum:'AzCon Holding’s system for collecting and rating ideas.',flow:'Idea|Collected|Rated|Picked',did:PM,shots:[['work/ideabank-1.jpg','IdeaBank, sending an idea']],links:[['Project page at Azsoftware',AZ+17]]},
  {k:'canscreen',t:'Canscreen',role:'BA',org:'Azsoftware',sum:'A web platform that digitises hiring and automates first screening.',flow:'Applicant|Auto screening|Shortlist|Recruiter',did:BA,shots:[['work/canscreen-1.jpg','Canscreen, a candidate with a resume score']],links:[['Project page at Azsoftware',AZ+7]]},
+ {k:'mochi',g:'Co-founded',t:'Mochi AI',role:'Co-founder, technical lead',org:'Mochi AI',sum:'An AI study app. Students add notes, PDFs, slides, photos or links and get <strong>quizzes, flashcards and a review plan</strong>, with streaks, leagues and duels to keep them going. Live on Android and the web, iPhone next. A partner company, separate from OneCubeStudio.',flow:'Your notes|AI quiz|Flashcards|Review plan',did:['Led the technical side from the first build to the v1 launch. AI writes the code, I own the spec and the quality','Turned the founders’ product decisions into specs and checked every change on the phone and the web','Set up the backend, the stores and the payments for a premium plan and a one-off exam pass','Shipped to Google Play and the web, then handed day-to-day running to my co-founder'],shots:[['work/mochi-1.jpg','Mochi AI, the mochiai.app home page'],['work/mochi-2.jpg','Mochi AI on the web, the start of onboarding']],links:[['mochiai.app','https://mochiai.app'],['Google Play','https://play.google.com/store/apps/details?id=app.mochiai.mochi']]},
  {k:'workspace',t:'AI workspace for analysts',role:'Case study',org:'Innovation and Digital Development Agency',sum:'I built a shared Claude Code workspace so analysts stop writing the same documents from scratch. <strong>22 skills</strong> write each document in the agency’s format, <strong>17 agents</strong> check the work against the rules, and <strong>12+ analysts</strong> use it.',flow:'Before: from zero|22 skills write|17 agents check|12+ analysts',did:['Wrote 22 skills that produce each document in the agency’s format','Set up 17 agents that check the work against the rules','Keep it all in one place with GitHub Actions']}
 ];
 function flowSVG(f){
