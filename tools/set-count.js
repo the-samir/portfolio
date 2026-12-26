@@ -7,7 +7,6 @@ if (!Number.isInteger(n) || n < 1 || n > 999) { console.error('Give a whole numb
 const root = path.join(__dirname, '..');
 const rules = {
   'public/index.html': [
-    /(<b data-n=")\d+(">0<\/b><span>myGov services)/,
     /(Own )\d+( myGov services)/,
     /(<strong>)\d+( services<\/strong> on Azerbaijan)/,
   ],
