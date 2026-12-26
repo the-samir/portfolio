@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Samir Abilhasanli</title>
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Samir Abilhasanli, service designer and product owner in Baku. Government digital services, product work at Azsoftware, and founder of OneCubeStudio, maker of the Vein music player.">
+<meta name="description" content="Samir Abilhasanli, service designer and product owner in Baku. Founder of OneCubeStudio, maker of Vein, Heyo and Sunpage, and the technical side of Mochi AI, Blushie and Zang Farm.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Samir Abilhasanli, service designer and product owner">
 <meta property="og:description" content="I turn messy processes into clear specs, and ideas into shipped apps.">
@@ -138,7 +138,7 @@ p{margin:0 0 12px;text-wrap:pretty}
 .idx .n{font:500 13px/1 var(--fm);color:var(--soft)}
 .idx .t{font:800 clamp(30px,4.6vw,76px)/1 var(--fd);letter-spacing:-.035em;transition:transform .5s var(--out),color .3s}
 .idx .r{font-size:14px;color:var(--soft);line-height:1.4}
-.idx .r b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.idx .r .tag{margin-bottom:8px}.idx .r b{display:block;color:var(--ink);font-weight:500;font-size:15px}
 .idx .ar{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background-color .3s,border-color .3s,transform .4s var(--out)}
 .idx .ar svg{width:15px;height:15px}
 .idx .th{display:none}
@@ -153,6 +153,12 @@ p{margin:0 0 12px;text-wrap:pretty}
  .idx .th{display:block;grid-column:1/-1;border-radius:10px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/10;background:var(--panel)}
  .idx .th img{width:100%;height:100%;object-fit:cover}
 }
+.past{margin-top:clamp(48px,6vw,88px)}
+.past h3{font:800 24px/1.2 var(--fd);letter-spacing:-.015em;margin:0 0 18px}
+.past dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(28px,5vw,72px)}
+.past dt{font-weight:600}.past dd{margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.5}
+.past strong{color:var(--ink);font-weight:500}.past small{display:block;font-size:14px;margin-top:4px}
+@media(max-width:700px){.past dl{grid-template-columns:minmax(0,1fr)}}
 .idx .g{padding:26px 0 10px;border-bottom:1px solid var(--line)}
 
 /* cursor preview */
@@ -367,22 +373,31 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
     </div>
     <div class="foot wrap">
       <div class="me"><img src="photo.jpg" alt="Portrait of Samir Abilhasanli" width="720" height="720"><div><b>Samir Abilhasanli</b><span>Innovation and Digital Development Agency</span></div></div>
-      <p>I design myGov services for Azerbaijan and run my own apps at OneCubeStudio. On my apps, AI writes the code and I own everything else.</p>
+      <p>I run my own apps at OneCubeStudio and design digital services by day. On my apps, AI writes the code and I own everything else.</p>
       <div class="row"><a class="btn g" href="#contact">Hire me</a><a class="btn" href="#contact">Build your app</a><a class="btn" href="cv.pdf">CV ↓</a></div>
     </div>
   </div>
 </section>
 
 <section class="nums pad" aria-label="In numbers">
-  <div class="rv"><b data-n="19">0</b><span>myGov services I own, from AS-IS to BRD</span></div>
+  <div class="rv"><b data-n="6">0</b><span>apps I’m building, alone or with a partner</span></div>
+  <div class="rv"><b data-n="2">0</b><span>of them live today, Vein and Mochi AI</span></div>
   <div class="rv"><b data-n="5">0</b><span>platforms Vein ships on</span></div>
-  <div class="rv"><b data-n="22">0</b><span>skills in the AI workspace I built for analysts</span></div>
-  <div class="rv"><b data-n="12" data-s="+">0</b><span>analysts use that workspace</span></div>
+  <div class="rv"><b data-n="1">0</b><span>account across the OneCubeStudio apps</span></div>
 </section>
 
 <section class="sec pad" id="work"><div class="wrap">
-  <div class="head rv"><h2>Selected work</h2><p>Public services, business systems, an AI study app and an AI workspace. Open any project to see the screens and what I did.</p></div>
+  <div class="head rv"><h2>Selected work</h2><p>Three apps from my studio and three with a partner. Open any of them to see the screens and what I do.</p></div>
   <ol class="idx" id="idx"></ol>
+  <div class="past rv">
+    <h3>Services and client work</h3>
+    <dl>
+      <div><dt>myGov services</dt><dd><strong>19 services</strong> on Azerbaijan’s government portal, from AS-IS analysis to BRD. <small>Service designer, Innovation and Digital Development Agency</small></dd></div>
+      <div><dt>AI workspace for analysts</dt><dd>A shared Claude Code workspace with 22 skills, used by at least 12 analysts. <small>Built at the Innovation and Digital Development Agency</small></dd></div>
+      <div><dt>e-Xidmət, e-ƏNQ, E-Formulyar</dt><dd>The e-services portal, electronic waybill and trip form app of AYNA, the Land Transport Agency. <small>Product owner and BA, Azsoftware</small></dd></div>
+      <div><dt>SafeIz, IdeaBank, Canscreen</dt><dd>Security incident reports, AzCon Holding’s idea system and automated hiring. <small>BA, Azsoftware</small></dd></div>
+    </dl>
+  </div>
 </div></section>
 
 <section class="quote pad"><div class="wrap">
@@ -433,7 +448,7 @@ footer kbd{min-width:24px;height:24px;font-size:12px}
     </div>
   </div>
   <div class="eco eco-tail">
-    <p class="eco-also rv"><span class="mono">Separate from OneCubeStudio</span> <b>Mochi AI</b>, co-founder since Sep 2026. An AI study app, live on Android and the web, iPhone next. I handled the technical side. <a href="https://mochiai.app">mochiai.app</a></p>
+    <p class="eco-also rv"><span class="mono">Separate from OneCubeStudio</span> <b>Mochi AI</b>, <b>Blushie</b> and <b>Zang Farm</b> are apps I work on with a partner. I handle the technical side. <a href="#work">See them in my work</a></p>
   </div>
 </div></section>
 
@@ -534,7 +549,7 @@ $('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'
   {t:'Approve',n:'<b>Approve.</b> One owner approves, with a deadline.'},
   {t:'Sign and stamp',c:1,n:'<b>Sign and stamp</b> is <em>cut</em>. An e-signature replaces the stamp.'},
   {t:'Notify',n:'<b>Notify.</b> The person gets the result without asking for it.'},
-  {e:'end',l:'Done',n:'<b>Done.</b> 9 steps became 4. This is what I do with myGov services, from AS-IS to BRD.'}];
+  {e:'end',l:'Done',n:'<b>Done.</b> 9 steps became 4. This is what I do with every process, from AS-IS to BRD.'}];
  const ALL=S.filter(n=>n.t).length,KEEP=S.filter(n=>n.t&&!n.c).length;
  S.forEach(n=>{const el=document.createElement('button');el.type='button';el.className='nd '+(n.t?'t':n.g?'gw':'ev')+(n.e?' '+n.e:'')+(n.c?'':' k');el.setAttribute('aria-label',(n.t||n.g||n.l)+(n.c?', cut in TO-BE':''));if(n.t)el.innerHTML=`<s>${n.t}</s>`;else el.innerHTML=`<span class="nl">${n.g||n.l}</span>`;n.el=el;stage.append(el)});
  let W=1000,H=200,seed=1,wig=[],raf,state=0,drag=null,T=0,mode=0,sel=null,busy=false;
@@ -612,20 +627,13 @@ $('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'
 })();
 
 /* projects */
-const AZ='https://azsoftware.az/projects/';
-const BA=['Wrote the BRD, specs and test scenarios','Supported UAT and triaged defects and change requests'];
-const PO=['Ran the backlog with user stories and acceptance criteria',...BA,'Led the work to launch'];
-const PM=[...BA,'Managed the project with the client and the team'];
 const P=[
- {k:'mygov',g:'Public services',t:'myGov services',role:'Service designer',org:'Innovation and Digital Development Agency',sum:'<strong>19 services</strong> on Azerbaijan’s government portal, from AS-IS analysis to BRD. I map how each service works today, find the steps that can go, and write the requirements developers build from.',flow:'AS-IS|TO-BE|?Agreed?|BRD',did:['Map how each service works today (AS-IS) and how it should work (TO-BE) in BPMN','Run workshops with the agencies that own the services','Test the APIs in Postman and review the Figma mockups','Write the BRD the developers build from'],links:[['myGov portal','https://my.gov.az/']]},
- {k:'ayna',t:'e-Xidmət portal',role:'Product owner, BA',org:'Azsoftware',sum:'The single e-services portal of AYNA, the Land Transport Agency.',flow:'Carrier|e-Xidmət portal|AYNA',did:PO,shots:[['work/ayna-1.jpg','e-Xidmət portal, the list of applications'],['work/ayna-2.jpg','e-Xidmət portal, a new application step by step']],links:[['Project page at Azsoftware',AZ+2]]},
- {k:'eanq',g:'Apps and business systems',t:'e-ƏNQ',role:'Product owner, BA',org:'Azsoftware',sum:'<strong>Elektron əmtəə nəqliyyat qaiməsi</strong>, the electronic waybill for goods transport. An AYNA service, used to monitor domestic freight.',flow:'Waybill issued|Freight moves|Agency monitors',did:PO,shots:[['work/eanq-1.jpg','e-ƏNQ, a waybill with its parties, addresses and cargo']],links:[['Project page at Azsoftware',AZ+12]]},
- {k:'formulyar',t:'E-Formulyar',role:'Product owner, BA',org:'Azsoftware',sum:'An AYNA service: a mobile app for carriers to fill in trip forms electronically, as the law requires.',flow:'Carrier|Trip form|Submitted',did:PO,shots:[['work/formulyar-1.jpg','E-Formulyar on a phone']],links:[['Project page at Azsoftware',AZ+4]]},
- {k:'safeiz',t:'SafeIz',role:'BA, project manager',org:'Azsoftware',sum:'A mobile app for reporting and managing security incidents, so management hears about them in real time.',flow:'Incident|Report|?Complete?|Review',did:PM,links:[['Project page at Azsoftware',AZ+11]]},
- {k:'ideabank',t:'IdeaBank',role:'BA, project manager',org:'Azsoftware',sum:'AzCon Holding’s system for collecting and rating ideas.',flow:'Idea|Collected|Rated|Picked',did:PM,shots:[['work/ideabank-1.jpg','IdeaBank, sending an idea']],links:[['Project page at Azsoftware',AZ+17]]},
- {k:'canscreen',t:'Canscreen',role:'BA',org:'Azsoftware',sum:'A web platform that digitises hiring and automates first screening.',flow:'Applicant|Auto screening|Shortlist|Recruiter',did:BA,shots:[['work/canscreen-1.jpg','Canscreen, a candidate with a resume score']],links:[['Project page at Azsoftware',AZ+7]]},
- {k:'mochi',g:'Co-founded',t:'Mochi AI',role:'Co-founder, technical lead',org:'Mochi AI',sum:'An AI study app. Students add notes, PDFs, slides, photos or links and get <strong>quizzes, flashcards and a review plan</strong>, with streaks, leagues and duels to keep them going. Live on Android and the web, iPhone next. A partner company, separate from OneCubeStudio.',flow:'Your notes|AI quiz|Flashcards|Review plan',did:['Led the technical side from the first build to the v1 launch. AI writes the code, I own the spec and the quality','Turned the founders’ product decisions into specs and checked every change on the phone and the web','Set up the backend, the stores and the payments for a premium plan and a one-off exam pass','Shipped to Google Play and the web, then handed day-to-day running to my co-founder'],shots:[['work/mochi-1.jpg','Mochi AI, the mochiai.app home page'],['work/mochi-2.jpg','Mochi AI on the web, the start of onboarding']],links:[['mochiai.app','https://mochiai.app'],['Google Play','https://play.google.com/store/apps/details?id=app.mochiai.mochi']]},
- {k:'workspace',t:'AI workspace for analysts',role:'Case study',org:'Innovation and Digital Development Agency',sum:'I built a shared Claude Code workspace so analysts stop writing the same documents from scratch. <strong>22 skills</strong> write each document in the agency’s format, <strong>17 agents</strong> check the work against the rules, and <strong>12+ analysts</strong> use it.',flow:'Before: from zero|22 skills write|17 agents check|12+ analysts',did:['Wrote 22 skills that produce each document in the agency’s format','Set up 17 agents that check the work against the rules','Keep it all in one place with GitHub Actions']}
+ {k:'vein',g:'OneCubeStudio',t:'Vein',st:'Live',role:'Founder, product lead',org:'OneCubeStudio',sum:'A music player for the songs you already own. Live on <strong>Android, iPhone and iPad, Windows, Linux and the web</strong>, Mac next.',flow:'Your songs|One library|Every device|Listen together',did:['Write the specs and decide what gets built. AI writes the code','Test every change on real phones','Run the roadmap, the releases and the store pages'],shots:[['vein.jpg','Vein on a computer, the now playing screen']],links:[['veinmusic.app','https://veinmusic.app'],['Google Play','https://play.google.com/store/apps/details?id=abyssal.works.vein'],['App Store','https://apps.apple.com/app/id6828825988']]},
+ {k:'heyo',t:'Heyo',st:'In testing',role:'Founder, product lead',org:'OneCubeStudio',sum:'Encrypted chat for friends, with <strong>private groups and voice calls</strong>. Testers have it on Android now.',flow:'You write|Phone encrypts|Friend reads',did:['Write the specs and decide what gets built. AI writes the code','Test every change on real phones','Run the closed test on Google Play'],shots:[['work/heyo-1.jpg','Heyo, from the heyochat.app home page']],links:[['heyochat.app','https://heyochat.app']]},
+ {k:'sunpage',t:'Sunpage',st:'In testing',role:'Founder, product lead',org:'OneCubeStudio',sum:'<strong>A diary, notes and tasks on one page</strong>, encrypted on your phone. Testers have it on Android now.',flow:'Write today|Link notes|Look back',did:['Write the specs and decide what gets built. AI writes the code','Test every change on real phones','Run the closed test on Google Play'],shots:[['work/sunpage-1.jpg','Sunpage, the year view and the backup settings']],links:[['sunpage.app','https://sunpage.app']]},
+ {k:'mochi',g:'With a partner',t:'Mochi AI',st:'Live',role:'Co-founder, technical lead',org:'Mochi AI',sum:'An AI study app. Students add notes, PDFs, slides, photos or links and get <strong>quizzes, flashcards and a review plan</strong>, with streaks, leagues and duels to keep them going. Live on Android and the web, iPhone next. A partner company, separate from OneCubeStudio.',flow:'Your notes|AI quiz|Flashcards|Review plan',did:['Led the technical side from the first build to the v1 launch. AI writes the code, I own the spec and the quality','Turned the founders’ product decisions into specs and checked every change on the phone and the web','Set up the backend, the stores and the payments for a premium plan and a one-off exam pass','Shipped to Google Play and the web, then handed day-to-day running to my co-founder'],shots:[['work/mochi-1.jpg','Mochi AI, the mochiai.app home page'],['work/mochi-2.jpg','Mochi AI on the web, the start of onboarding']],links:[['mochiai.app','https://mochiai.app'],['Google Play','https://play.google.com/store/apps/details?id=app.mochiai.mochi']]},
+ {k:'blushie',t:'Blushie',st:'Coming soon',role:'Technical side',org:'A partner’s app',sum:'A skincare app for iPhone. A weekly selfie gives a <strong>cosmetic skin check</strong>, a label scan shows what is inside a product, and a kitten called Mimi keeps the routine going. Not medical advice. Coming soon to the App Store.',flow:'Selfie|Skin check|Label scan|Daily routine',did:['Set up the backend, sign-in, subscriptions and the website','Prepare the store pages and submit the app to the App Store','Get the Android version ready. The idea and the product decisions are my partner’s'],shots:[['work/blushie-1.jpg','Blushie: today, a skin check and a product check']],links:[['blushie.app','https://blushie.app']]},
+ {k:'zang',t:'Zang Farm',st:'In testing',role:'Technical side',org:'A partner’s app',sum:'<strong>A smart ear tag and an app for cattle farms</strong> in Azerbaijan. It is made to tell the farmer early about illness, heat or calving. The website is live and the phone app is in testing.',flow:'Ear tag|Barn receiver|App|Farmer acts',did:['Set up the domain, hosting, database and store accounts','Get the test builds onto Google Play and check them on a real phone','The idea and the product decisions are my partner’s'],shots:[['work/zang-1.jpg','Zang Farm on a phone: today, one cow and the alerts, in Azerbaijani']],links:[['zangfarm.com','https://zangfarm.com']]}
 ];
 function flowSVG(f){
  const s=f.split('|'),n=s.length,w=150,gap=46,W=n*w+(n-1)*gap;let o=`<svg viewBox="-4 -30 ${W+8} 120" aria-hidden="true">`;
@@ -634,7 +642,7 @@ function flowSVG(f){
   else{const words=x.split(' ');const l1=words.length>2?words.slice(0,Math.ceil(words.length/2)).join(' '):x,l2=words.length>2?words.slice(Math.ceil(words.length/2)).join(' '):'';o+=`<rect x="${cx-w/2}" y="2" width="${w}" height="56" rx="10"/>`+(l2?`<text x="${cx}" y="27">${l1}</text><text x="${cx}" y="45">${l2}</text>`:`<text x="${cx}" y="35">${l1}</text>`)}});
  return o+'</svg>'}
 const arr=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>`;
-$('#idx').innerHTML=P.map((p,i)=>(p.g?`<li class="g mono" aria-hidden="true">${p.g}</li>`:'')+`<li><button type="button" data-i="${i}" aria-haspopup="dialog"><span class="n">0${i+1}</span><span class="t">${p.t}</span><span class="r"><b>${p.role}</b>${p.org}${p.shots?` · ${p.shots.length} screen${p.shots.length>1?'s':''}`:''}</span><span class="ar">${arr}</span>${p.shots?`<span class="th"><img src="${p.shots[0][0]}" alt="" loading="lazy"></span>`:''}</button></li>`).join('');
+$('#idx').innerHTML=P.map((p,i)=>(p.g?`<li class="g mono" aria-hidden="true">${p.g}</li>`:'')+`<li><button type="button" data-i="${i}" aria-haspopup="dialog"><span class="n">0${i+1}</span><span class="t">${p.t}</span><span class="r"><span class="tag${p.st==='Live'?' live':' work'}">${p.st}</span><b>${p.role}</b>${p.org}</span><span class="ar">${arr}</span>${p.shots?`<span class="th"><img src="${p.shots[0][0]}" alt="" loading="lazy"></span>`:''}</button></li>`).join('');
 
 /* cursor preview */
 (()=>{const pv=$('#pv');let x=innerWidth/2,y=innerHeight/2,tx=x,ty=y,on=false,cur=-1,raf;
@@ -648,7 +656,7 @@ $('#idx').innerHTML=P.map((p,i)=>(p.g?`<li class="g mono" aria-hidden="true">${p
 /* sheet */
 const cs=$('#case'),cb=$('#cb');let ci=0,opener=null;
 function show(i){ci=(i+P.length)%P.length;const p=P[ci];$('#cn').textContent=`Project ${ci+1} of ${P.length}`;
- let h=`<p class="mono">${p.role} · ${p.org}</p><h2 id="ct">${p.t}</h2><p class="sum">${p.sum}</p>`;
+ let h=`<p class="mono">${p.role} · ${p.org} · ${p.st}</p><h2 id="ct">${p.t}</h2><p class="sum">${p.sum}</p>`;
  if(p.shots)h+=`<h3>Screens</h3><div class="shots">${p.shots.map(([u,c])=>`<figure style="margin:0"><button type="button" data-zoom="${u}" data-cap="${c}"><img src="${u}" alt="${c}" width="1504" height="960"></button><figcaption>${c}</figcaption></figure>`).join('')}</div>`;
  h+=`<h3>What I did</h3><ol>${p.did.map(d=>`<li><span>${d}</span></li>`).join('')}</ol>`;
  h+=`<h3>How it flows</h3><div class="fl">${flowSVG(p.flow)}</div>`;
