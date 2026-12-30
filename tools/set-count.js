@@ -28,5 +28,4 @@ for (const [file, res] of Object.entries(rules)) {
   }
   fs.writeFileSync(p, s);
 }
-fs.copyFileSync(path.join(root, 'public/index.html'), path.join(root, 'drafts/wow-b/index.html'));
 console.log(changed ? `Count set to ${n}` : `Count already ${n}, nothing changed`);
